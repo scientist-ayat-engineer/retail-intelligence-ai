@@ -1,0 +1,33 @@
+body[data-f=saas]{--bg:#050b1f;--tx:#eef4ff;--mu:#9db0d6;--v:#1e8fff;--c:#9b5cff;--m:#22d3ee;background:radial-gradient(90% 60% at 80% 0,#10307055,transparent),var(--bg)}
+body[data-f=saas] main{max-width:1400px;padding-top:10px}
+body[data-f=saas] nav{background:linear-gradient(#08142f,#050b1f)}
+body[data-f=saas] nav button.on{background:linear-gradient(90deg,#1e8fff66,#1e8fff14);box-shadow:0 0 22px #1e8fff66,inset 3px 0 0 var(--m)}
+body[data-f=saas] .card{background:linear-gradient(155deg,#11244d,#0a1330);border:1px solid #2b5bb855;border-radius:16px;box-shadow:inset 0 0 30px #1e8fff12}
+body[data-f=saas] .card:hover{border-color:var(--m);box-shadow:0 0 26px #1e8fff44}
+.nx .hero{position:relative;padding:22px 0 30px;border-bottom:2px solid #1e8fff44;margin-bottom:18px;min-height:150px}
+.nx .hero h1{font-size:clamp(1.6rem,3vw,2.4rem);background:none;color:var(--tx);animation:none}.nx h1 em{font-style:normal;color:var(--m)}
+.nx .sky{position:absolute;right:0;bottom:0;width:min(46%,480px);z-index:-1}.nx .sky path{animation:glowline 3s ease-in-out infinite}
+@keyframes glowline{50%{filter:drop-shadow(0 0 9px #22d3ee)}}
+.nx .find{width:min(100%,460px);text-align:left;border-radius:12px;margin-bottom:6px}
+.nx .kp{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}.nx .nk{font:800 1.6rem Unbounded,sans-serif;display:block}
+.nx .kp .card{border-top:3px solid var(--k)}.nx .nk{color:var(--k)}
+.nx .wide{grid-template-columns:2fr 1fr}.nx .three{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+@media(max-width:1100px){.nx .wide{grid-template-columns:1fr}}
+.nx .area{fill:#1e8fff33;animation:rise 1.6s backwards}
+.nx .orbit{width:min(100%,280px)}.nx .ag{width:64px;height:64px;margin:-32px;font-size:.6rem}.nx .ag b{font-size:1.1rem}.nx .core{font-size:.6rem}
+.nx .donut{display:block;max-width:220px;margin:auto}.nx .donut circle{fill:none;stroke-width:28;animation:draw 1.8s backwards}
+.nx .key{display:flex;justify-content:space-between;font-size:.9rem}.nx .key i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:8px}
+.nx .top{display:flex;gap:12px;flex-wrap:wrap}.nx .top .find{flex:1;max-width:600px;margin:0}
+.nx .chip{margin-left:auto;border:1px solid #2b5bb8;border-radius:12px;padding:8px 14px;background:#0a1330}.nx .chip+.chip{margin-left:0}.av{background:#1e5fbf;border-radius:50%;padding:6px}
+.nx .hero .sky{z-index:0;right:17%;width:min(40%,460px)}.nx .tag{position:absolute;right:0;top:45px;font-weight:700;text-align:right}
+@media(max-width:1100px){.nx .hero .sky,.nx .tag{display:none}}
+.minar{filter:drop-shadow(0 0 8px #7cc8ff);animation:glowline 3s infinite}
+.side{display:none;text-align:center;margin-top:auto;font-weight:700}.side em{font-style:normal;color:var(--m)}
+@media(min-width:900px) and (min-height:700px){.side{display:block}body[data-f=saas] nav #open{display:none}}
+.nx .kp .card{display:flex;gap:14px;align-items:center;position:relative;border:1px solid var(--k);box-shadow:inset 0 0 40px color-mix(in srgb,var(--k) 22%,transparent)}
+.ic{font-size:1.7rem;padding:8px 12px;border-radius:14px;background:color-mix(in srgb,var(--k) 25%,transparent)}
+.spark{position:absolute;right:10px;bottom:8px;width:70px}.spark polyline{fill:none;stroke:var(--k);stroke-width:2;stroke-dasharray:900;animation:draw 2s backwards}
+.nx .four{grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));align-items:stretch}
+.nx .flow{stroke:#22d3ee;stroke-width:3;stroke-dasharray:8 140;animation:run 2s linear infinite}
+.nx .hub,.nx .nd{fill:#0b1f4d;stroke:#22d3ee;stroke-width:2}.nx .hub{animation:glowline 2s infinite}.nx text.w{fill:#fff;font-weight:700}
+.nx .four .bar{grid-template-columns:105px 1fr 40px}

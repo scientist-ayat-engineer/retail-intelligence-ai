@@ -1,0 +1,48 @@
+(async()=>{
+const API=await (await fetch("/api/data")).json();
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],calm=matchMedia("(prefers-reduced-motion:reduce)").matches;
+[["📊","Analyst"],["🏷️","Classifier"],["📚","Knowledge"],["💡","Advisor"]].forEach(([i,n],k)=>{const a=k*Math.PI/2,d=document.createElement("div");d.className="ag";d.style.left=50+42*Math.cos(a)+"%";d.style.top=50+42*Math.sin(a)+"%";d.innerHTML=`<b>${i}</b>${n}`;$(".ring").append(d)});
+const R=API.reviews;
+const all=Object.values(R).flat();$("#tape").innerHTML=[...all,...all].map(t=>`<span>${t}</span>`).join("");
+const bars=(el,d)=>{const m=Math.max(...d.map(x=>x[1]));$(el).innerHTML=d.map(([n,v],i)=>`<div class="bar"><span>${n}</span><span><i style="width:${v/m*100}%;animation-delay:${i*.07}s"></i></span><span>${v}</span></div>`).join("")};
+const P=API.products,CAT=Object.entries(API.categories);
+function charts(){bars("#rev",P.map(p=>[p[0],p[1]]));bars("#def",P.map(p=>[p[0],p[2]]).sort((a,b)=>b[1]-a[1]));bars("#cat",CAT);
+const M=API.monthly,pt=M.map((v,i)=>[30+i*68,180-(v-Math.min(...M))*45]);
+$("#mon").innerHTML=`<svg viewBox="0 0 400 220" role="img" aria-label="Monthly revenue line chart"><path class="line" d="M${pt.join("L")}"/>${pt.map(([x,y],i)=>`<circle cx="${x}" cy="${y}" r="5" fill="#ff6b9a"/><text x="${x}" y="${y-12}">${M[i]}</text><text x="${x}" y="212">${"Jan Feb Mar Apr May Jun".split(" ")[i]}</text>`).join("")}</svg>`;
+$("#kpis").innerHTML=[["Net revenue, PKR million",96.5,1],["Orders after cleaning",5000,0],["Customer reviews",1200,0],["Defect complaints",184,0]].map(k=>`<div class="card"><span class="big">0</span><p>${k[0]}</p></div>`).join("");
+API.kpis.forEach((v,i)=>{const e=$$(".big")[i];let s;const f=t=>{s??=t;const k=Math.min((t-s)/1500,1);e.textContent=(v*(1-(1-k)**3)).toLocaleString("en",{maximumFractionDigits:i?0:1});if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)});tilt()}
+function tilt(){if(calm)return;$$("#dash .card").forEach(c=>{c.onpointermove=e=>{const r=c.getBoundingClientRect();c.style.transform=`perspective(700px) rotateY(${((e.clientX-r.left)/r.width-.5)*10}deg) rotateX(${(.5-(e.clientY-r.top)/r.height)*10}deg)`};c.onpointerleave=()=>c.style.transform=""})}
+function show(p){if(!["home","dash","chat","explore"].includes(p))p="home";$$("section").forEach(s=>s.classList.toggle("on",s.id==p));$$("nav button").forEach(b=>b.classList.toggle("on",b.dataset.p==p));if(p=="dash")charts()}
+$$("[data-p]").forEach(b=>b.onclick=()=>location.hash=b.dataset.p);onhashchange=()=>show(location.hash.slice(1));
+const N=["Manager","Analyst","Classifier","Knowledge","Advisor"];$("#steps").innerHTML=N.map(n=>`<span>${n}</span>`).join("");
+const QA=["Which product generated the highest revenue?","Which product received the most defect complaints?","What is the company's refund policy?","Which products should management investigate first?","Can a customer replace defective earbuds after five days?","Analyze customer complaints and recommend improvements based on company policies."];
+let busy;const wait=t=>new Promise(r=>setTimeout(r,t));
+const say=(t,c="")=>{const d=document.createElement("div");d.className="msg "+c;d.textContent=t;$("#log").append(d);$("#log").scrollTop=1e6;return d};
+async function ask(q){if(busy||!q.trim())return;busy=1;say(q,"me");const s=$$("#steps span");s.forEach(x=>x.className="");const m=say("Agents are working…");s[0].className="lit";
+try{const r=await fetch("/api/ask",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({question:q})});if(!r.ok)throw 0;const d=await r.json();
+for(const n of d.agents){await wait(350);s[["analyst","classifier","knowledge","recommend"].indexOf(n)+1].className="lit"}m.textContent=d.answer}catch{m.textContent="The server did not answer. Check that it is running, then send again."}$("#log").scrollTop=1e6;busy=0}
+QA.forEach(x=>{const b=document.createElement("button");b.textContent=x;b.onclick=()=>ask(x);$("#ex").append(b)});
+const send=()=>{if(busy)return;ask($("#q").value);$("#q").value=""};$("#send").onclick=send;$("#q").onkeydown=e=>{if(e.key=="Enter")send()};
+Object.keys(R).forEach((c,i)=>{const b=document.createElement("button");b.textContent=c;b.onclick=()=>{$$("#chips button").forEach(x=>x.classList.toggle("on",x==b));$("#list").innerHTML=R[c].map(t=>`<div class="msg" style="margin-bottom:10px;max-width:100%">${t}</div>`).join("")};$("#chips").append(b);if(!i)b.click()});
+$("#pol").innerHTML="<h3>Company policies</h3>"+[["Returns","Unopened products: within 14 days with proof of purchase. Opened earbuds cannot be returned for a change of mind."],["Warranty","Confirmed manufacturing defects within 7 days: replacement. Later: repair. Audio 6 months, others 12."],["Delivery","Karachi and Lahore 2-4 business days; Islamabad, Multan and Peshawar 3-6."],["Billing and refunds","Approved refunds take 5-7 business days."],["Order fulfillment","Report missing or wrong items within 48 hours with order ID and photos."]].map(p=>`<details><summary>${p[0]}</summary><p>${p[1]}</p></details>`).join("");
+const cv=$("canvas"),g=cv.getContext("2d");let mx=-999,my=-999;const D=Array.from({length:70},()=>[Math.random(),Math.random(),Math.random()-.5,Math.random()-.5]);onpointermove=e=>{mx=e.clientX;my=e.clientY};
+function frame(){const W=cv.width=innerWidth,H=cv.height=innerHeight,Q=D.map(d=>{d[0]=(d[0]+d[2]/2500+1)%1;d[1]=(d[1]+d[3]/2500+1)%1;return[d[0]*W,d[1]*H]});
+Q.forEach(([x,y],i)=>{g.fillStyle="#3ff0c2";g.fillRect(x,y,2,2);[...Q.slice(i+1),[mx,my]].forEach(([u,v])=>{const l=Math.hypot(x-u,y-v);if(l<130){g.strokeStyle=`rgba(139,108,255,${1-l/130})`;g.beginPath();g.moveTo(x,y);g.lineTo(u,v);g.stroke()}})});requestAnimationFrame(frame)}
+if(!calm)frame();
+addEventListener("pointermove",e=>{$("#glow").style.left=e.clientX+"px";$("#glow").style.top=e.clientY+"px"});
+function donut(){const col=["#3ff0c2","#8b6cff","#ff6b9a","#ffc857","#5cc8ff"],C=CAT.map(([n,v],i)=>[n,v,col[i]]);let at=0;$("#donut").innerHTML=C.map(([n,v,c])=>{const p=v/API.kpis[2]*100,o=-at;at+=p;return `<circle cx="130" cy="130" r="100" pathLength="100" stroke="${c}" data-t="${n}|${v}" style="stroke-dasharray:${p-.6} ${100.6-p};stroke-dashoffset:${o}" transform="rotate(-90 130 130)"/>`}).join("")+`<text x="130" y="128">${API.kpis[2].toLocaleString("en")}</text><text x="130" y="156" style="font-size:14px">reviews</text>`;const T=$$("#donut text");$$("#donut circle").forEach(c=>c.onpointerenter=c.onclick=()=>{const [n,v]=c.dataset.t.split("|");T[0].textContent=v;T[1].textContent=n})}
+function pick(p){const [n,rev,d]=p,col=d>5?"#ff6b9a":d>3?"#ffc857":"#3ff0c2";$("#arc").style.stroke=col;$("#arc").style.strokeDasharray=d*10+" 100";$("#verdict").textContent=`${n}: ${d}% defect rate, PKR ${rev}M revenue. ${d>5?"Investigate first.":d>3?"Keep watching.":"Healthy."}`;$$("#prods button").forEach(b=>b.className=b.textContent==n?"on":"")}
+P.forEach(p=>{const b=document.createElement("button");b.textContent=p[0];b.onclick=()=>pick(p);$("#prods").append(b)});
+const base=show;show=p=>{base(p);if(p=="dash"){donut();pick(P.find(p=>p[0]=="Earbuds")||P[0])}};
+const CMD=[...[["Home","home"],["Dashboard","dash"],["AI agents","chat"],["Reviews and policies","explore"]].map(([n,h])=>["Open "+n,()=>location.hash=h]),...QA.map(x=>["Ask: "+x,()=>{location.hash="chat";ask(x)}])];
+const shut=()=>$("#pal").classList.remove("on");
+function find(){const f=$("#cmd").value.toLowerCase();$("#res").innerHTML="";CMD.filter(c=>c[0].toLowerCase().includes(f)).slice(0,6).forEach(([n,run])=>{const b=document.createElement("button");b.textContent=n;b.onclick=()=>{shut();run()};$("#res").append(b)})}
+const openPal=()=>{$("#pal").classList.add("on");$("#cmd").value="";find();$("#cmd").focus()};$("#open").onclick=openPal;$("#cmd").oninput=find;$("#pal").onclick=e=>{if(e.target.id=="pal")shut()};
+addEventListener("keydown",e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()=="k"){e.preventDefault();openPal()}if(e.key=="Escape")shut();if(e.key=="Enter"&&e.target.id=="cmd")$("#res button")?.click()});
+const table=k=>{$("#rows").innerHTML=[...P].sort((a,b)=>k?b[k]-a[k]:a[0].localeCompare(b[0])).map((p,i)=>`<tr style="animation-delay:${i*.04}s"><td>${p[0]}</td><td>${p[1]}</td><td>${p[2]}</td></tr>`).join("")};$$("th button").forEach(b=>b.onclick=()=>table(+b.dataset.k));table(1);
+const sim=()=>{const c=+$("#cut").value,n=Math.round(API.kpis[3]*c/100);$("#saved").textContent=n+" fewer";$("#sim").textContent=`Preventing ${c}% of defects would leave ${API.kpis[3]-n} defect complaints instead of ${API.kpis[3]}. This is a simple scenario, not a forecast.`};$("#cut").oninput=sim;sim();
+const gl=document.createElement("canvas");gl.id="globe";$("#orbit").prepend(gl);const x=gl.getContext("2d"),S=Array.from({length:420},(_,i)=>{const y=1-i/209.5,r=Math.sqrt(1-y*y),a=i*2.39996;return[Math.cos(a)*r,y,Math.sin(a)*r]});let turn=0,tip=.3;
+addEventListener("pointermove",e=>tip=(e.clientY/innerHeight-.5)*1.2);
+function spin3d(){const w=gl.clientWidth;if(w){if(gl.width!=w)gl.width=gl.height=w;x.clearRect(0,0,w,w);if(!calm)turn+=.005;const col=getComputedStyle(document.body).getPropertyValue("--v");x.fillStyle=col;S.forEach(([a,b,c])=>{const X=a*Math.cos(turn)-c*Math.sin(turn),Z=a*Math.sin(turn)+c*Math.cos(turn),Y=b*Math.cos(tip)-Z*Math.sin(tip),D=b*Math.sin(tip)+Z*Math.cos(tip);x.globalAlpha=.25+(D+1)*.37;x.beginPath();x.arc(w/2+X*w*.4,w/2+Y*w*.4,1+(D+1),0,7);x.fill()})}requestAnimationFrame(spin3d)}spin3d();
+show(location.hash.slice(1));
+})().catch(()=>{document.querySelector("#load p").textContent="Could not load data. Refresh the page.";document.querySelector("#load").style.animation="none"});

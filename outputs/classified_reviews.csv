@@ -1,0 +1,1201 @@
+review_id,order_id,review_text,category,product_name,product_category
+1,2522,The casing cracked during normal use.,Product Defect,Blender,Kitchen
+2,3299,An accessory was missing.,Order Fulfillment,Air Fryer,Kitchen
+3,3104,Everything works perfectly.,Positive Feedback,Kettle,Kitchen
+4,1165,Excellent product quality.,Positive Feedback,Lamp,Office
+5,2463,The power button is broken.,Product Defect,Kettle,Kitchen
+6,4141,My refund is still pending.,Billing,Headphones,Audio
+7,1195,My order arrived three days late.,Delivery,Webcam,Office
+8,1159,The courier never contacted me.,Delivery,Keyboard,Office
+9,4689,I am very satisfied with my purchase.,Positive Feedback,Cooler,Cooling
+10,1313,I am very satisfied with my purchase.,Positive Feedback,Lamp,Office
+11,2533,Tracking stopped updating.,Delivery,Kettle,Kitchen
+12,4101,Great value for money.,Positive Feedback,Headphones,Audio
+13,2822,I am very satisfied with my purchase.,Positive Feedback,Blender,Kitchen
+14,4414,I would definitely purchase again.,Positive Feedback,Keyboard,Office
+15,1486,The parcel arrived at the wrong address.,Delivery,Webcam,Office
+16,2592,Excellent product quality.,Positive Feedback,Lamp,Office
+17,2254,I received a different colour.,Order Fulfillment,Earbuds,Audio
+18,4287,The invoice amount is incorrect.,Billing,Fan,Cooling
+19,460,My order arrived three days late.,Delivery,Lamp,Office
+20,2532,Excellent product quality.,Positive Feedback,Lamp,Office
+21,1743,I would definitely purchase again.,Positive Feedback,Earbuds,Audio
+22,4230,The courier never contacted me.,Delivery,Headphones,Audio
+23,2483,The courier never contacted me.,Delivery,Mouse,Office
+24,4031,The product keeps switching off.,Product Defect,Lamp,Office
+25,1421,I am very satisfied with my purchase.,Positive Feedback,Speaker,Audio
+26,4788,The courier never contacted me.,Delivery,Kettle,Kitchen
+27,1980,The product keeps switching off.,Product Defect,Keyboard,Office
+28,3892,Everything works perfectly.,Positive Feedback,Webcam,Office
+29,2493,Great value for money.,Positive Feedback,Headphones,Audio
+30,4841,Excellent product quality.,Positive Feedback,Kettle,Kitchen
+31,4556,Excellent product quality.,Positive Feedback,Mouse,Office
+32,3007,The courier never contacted me.,Delivery,Blender,Kitchen
+33,2729,I would definitely purchase again.,Positive Feedback,Keyboard,Office
+34,866,My order arrived three days late.,Delivery,Speaker,Audio
+35,3101,Everything works perfectly.,Positive Feedback,Mouse,Office
+36,1354,The invoice amount is incorrect.,Billing,Cooler,Cooling
+37,3851,Excellent product quality.,Positive Feedback,Cooler,Cooling
+38,3423,The courier never contacted me.,Delivery,Kettle,Kitchen
+39,4977,Excellent product quality.,Positive Feedback,Fan,Cooling
+40,4515,I am very satisfied with my purchase.,Positive Feedback,Lamp,Office
+41,515,It overheats within minutes.,Product Defect,Blender,Kitchen
+42,4576,Everything works perfectly.,Positive Feedback,Keyboard,Office
+43,2860,Delivery was postponed twice.,Delivery,Earbuds,Audio
+44,711,The parcel arrived at the wrong address.,Delivery,Cooler,Cooling
+45,1471,Everything works perfectly.,Positive Feedback,Air Fryer,Kitchen
+46,2180,My discount was not applied.,Billing,Webcam,Office
+47,2839,The power button is broken.,Product Defect,Earbuds,Audio
+48,3347,My discount was not applied.,Billing,Lamp,Office
+49,1842,My order arrived three days late.,Delivery,Mouse,Office
+50,1751,I am very satisfied with my purchase.,Positive Feedback,Air Fryer,Kitchen
+51,4210,My order arrived three days late.,Delivery,Earbuds,Audio
+52,4169,Everything works perfectly.,Positive Feedback,Kettle,Kitchen
+53,1384,I would definitely purchase again.,Positive Feedback,Air Fryer,Kitchen
+54,4316,Excellent product quality.,Positive Feedback,Lamp,Office
+55,3558,Excellent product quality.,Positive Feedback,Speaker,Audio
+56,1246,My discount was not applied.,Billing,Kettle,Kitchen
+57,4181,Excellent product quality.,Positive Feedback,Webcam,Office
+58,4118,I would definitely purchase again.,Positive Feedback,Lamp,Office
+59,4125,I am very satisfied with my purchase.,Positive Feedback,Lamp,Office
+60,2595,Delivery was postponed twice.,Delivery,Lamp,Office
+61,2080,Excellent product quality.,Positive Feedback,Air Fryer,Kitchen
+62,1749,The parcel arrived at the wrong address.,Delivery,Cooler,Cooling
+63,3147,Everything works perfectly.,Positive Feedback,Kettle,Kitchen
+64,2829,Everything works perfectly.,Positive Feedback,Speaker,Audio
+65,4117,Part of my order was missing.,Order Fulfillment,Lamp,Office
+66,27,The power button is broken.,Product Defect,Cooler,Cooling
+67,915,I am very satisfied with my purchase.,Positive Feedback,Earbuds,Audio
+68,3677,The product keeps switching off.,Product Defect,Blender,Kitchen
+69,3950,Delivery was postponed twice.,Delivery,Keyboard,Office
+70,689,Tracking stopped updating.,Delivery,Blender,Kitchen
+71,3816,Excellent product quality.,Positive Feedback,Fan,Cooling
+72,3272,I would definitely purchase again.,Positive Feedback,Earbuds,Audio
+73,2654,Excellent product quality.,Positive Feedback,Speaker,Audio
+74,1485,The product stopped working after two days.,Product Defect,Mouse,Office
+75,2662,I am very satisfied with my purchase.,Positive Feedback,Mouse,Office
+76,2073,The power button is broken.,Product Defect,Earbuds,Audio
+77,3123,I was charged twice.,Billing,Kettle,Kitchen
+78,1098,Everything works perfectly.,Positive Feedback,Lamp,Office
+79,1915,I was charged an additional fee.,Billing,Keyboard,Office
+80,1791,Great value for money.,Positive Feedback,Fan,Cooling
+81,3934,I was charged an additional fee.,Billing,Keyboard,Office
+82,3520,I would definitely purchase again.,Positive Feedback,Kettle,Kitchen
+83,4192,The power button is broken.,Product Defect,Speaker,Audio
+84,3729,It overheats within minutes.,Product Defect,Blender,Kitchen
+85,3111,Excellent product quality.,Positive Feedback,Cooler,Cooling
+86,767,Everything works perfectly.,Positive Feedback,Webcam,Office
+87,3543,The casing cracked during normal use.,Product Defect,Earbuds,Audio
+88,1761,Great value for money.,Positive Feedback,Lamp,Office
+89,2246,I am very satisfied with my purchase.,Positive Feedback,Blender,Kitchen
+90,1788,I would definitely purchase again.,Positive Feedback,Speaker,Audio
+91,4463,Great value for money.,Positive Feedback,Air Fryer,Kitchen
+92,4637,I was charged twice.,Billing,Keyboard,Office
+93,3332,The product stopped working after two days.,Product Defect,Cooler,Cooling
+94,4205,Everything works perfectly.,Positive Feedback,Air Fryer,Kitchen
+95,520,I am very satisfied with my purchase.,Positive Feedback,Blender,Kitchen
+96,360,I would definitely purchase again.,Positive Feedback,Lamp,Office
+97,869,I am very satisfied with my purchase.,Positive Feedback,Speaker,Audio
+98,1301,Part of my order was missing.,Order Fulfillment,Fan,Cooling
+99,1646,I am very satisfied with my purchase.,Positive Feedback,Mouse,Office
+100,3023,I received a different colour.,Order Fulfillment,Earbuds,Audio
+101,2540,The casing cracked during normal use.,Product Defect,Speaker,Audio
+102,2543,I am very satisfied with my purchase.,Positive Feedback,Keyboard,Office
+103,3248,The courier never contacted me.,Delivery,Kettle,Kitchen
+104,1558,Excellent product quality.,Positive Feedback,Fan,Cooling
+105,3832,The power button is broken.,Product Defect,Mouse,Office
+106,1805,The product keeps switching off.,Product Defect,Earbuds,Audio
+107,2326,The invoice amount is incorrect.,Billing,Kettle,Kitchen
+108,2474,The box was empty.,Order Fulfillment,Kettle,Kitchen
+109,2826,Everything works perfectly.,Positive Feedback,Mouse,Office
+110,1716,Great value for money.,Positive Feedback,Speaker,Audio
+111,3888,The courier never contacted me.,Delivery,Blender,Kitchen
+112,1137,Excellent product quality.,Positive Feedback,Keyboard,Office
+113,2406,Delivery was postponed twice.,Delivery,Mouse,Office
+114,2166,The product keeps switching off.,Product Defect,Fan,Cooling
+115,4570,My refund is still pending.,Billing,Kettle,Kitchen
+116,3406,Everything works perfectly.,Positive Feedback,Cooler,Cooling
+117,4206,I received the wrong product.,Order Fulfillment,Blender,Kitchen
+118,1643,The casing cracked during normal use.,Product Defect,Kettle,Kitchen
+119,4321,I was charged an additional fee.,Billing,Fan,Cooling
+120,1845,Tracking stopped updating.,Delivery,Earbuds,Audio
+121,4896,The product stopped working after two days.,Product Defect,Lamp,Office
+122,3507,An accessory was missing.,Order Fulfillment,Blender,Kitchen
+123,1725,Great value for money.,Positive Feedback,Lamp,Office
+124,1537,Everything works perfectly.,Positive Feedback,Mouse,Office
+125,459,Excellent product quality.,Positive Feedback,Mouse,Office
+126,1629,The product keeps switching off.,Product Defect,Earbuds,Audio
+127,4616,Tracking stopped updating.,Delivery,Air Fryer,Kitchen
+128,1166,I received the wrong product.,Order Fulfillment,Cooler,Cooling
+129,2559,Everything works perfectly.,Positive Feedback,Earbuds,Audio
+130,4997,The parcel arrived at the wrong address.,Delivery,Fan,Cooling
+131,218,Everything works perfectly.,Positive Feedback,Fan,Cooling
+132,3474,Excellent product quality.,Positive Feedback,Earbuds,Audio
+133,3246,Great value for money.,Positive Feedback,Speaker,Audio
+134,1762,The invoice amount is incorrect.,Billing,Webcam,Office
+135,530,The box was empty.,Order Fulfillment,Headphones,Audio
+136,58,I am very satisfied with my purchase.,Positive Feedback,Blender,Kitchen
+137,4621,I would definitely purchase again.,Positive Feedback,Blender,Kitchen
+138,3416,Everything works perfectly.,Positive Feedback,Lamp,Office
+139,2086,Great value for money.,Positive Feedback,Keyboard,Office
+140,168,I am very satisfied with my purchase.,Positive Feedback,Webcam,Office
+141,4052,Excellent product quality.,Positive Feedback,Speaker,Audio
+142,4347,Excellent product quality.,Positive Feedback,Earbuds,Audio
+143,30,It overheats within minutes.,Product Defect,Keyboard,Office
+144,756,Great value for money.,Positive Feedback,Mouse,Office
+145,175,The invoice amount is incorrect.,Billing,Fan,Cooling
+146,2828,Great value for money.,Positive Feedback,Fan,Cooling
+147,2891,Everything works perfectly.,Positive Feedback,Earbuds,Audio
+148,665,The courier never contacted me.,Delivery,Kettle,Kitchen
+149,885,Excellent product quality.,Positive Feedback,Kettle,Kitchen
+150,3643,Delivery was postponed twice.,Delivery,Fan,Cooling
+151,486,I am very satisfied with my purchase.,Positive Feedback,Cooler,Cooling
+152,1893,The courier never contacted me.,Delivery,Headphones,Audio
+153,1340,I would definitely purchase again.,Positive Feedback,Lamp,Office
+154,147,Part of my order was missing.,Order Fulfillment,Speaker,Audio
+155,2858,Great value for money.,Positive Feedback,Headphones,Audio
+156,1240,Excellent product quality.,Positive Feedback,Fan,Cooling
+157,332,Everything works perfectly.,Positive Feedback,Cooler,Cooling
+158,2390,I am very satisfied with my purchase.,Positive Feedback,Earbuds,Audio
+159,280,Part of my order was missing.,Order Fulfillment,Fan,Cooling
+160,1382,It overheats within minutes.,Product Defect,Keyboard,Office
+161,3557,Excellent product quality.,Positive Feedback,Kettle,Kitchen
+162,1502,Great value for money.,Positive Feedback,Cooler,Cooling
+163,2130,Everything works perfectly.,Positive Feedback,Air Fryer,Kitchen
+164,2436,The parcel arrived at the wrong address.,Delivery,Fan,Cooling
+165,3616,The product stopped working after two days.,Product Defect,Kettle,Kitchen
+166,3977,I would definitely purchase again.,Positive Feedback,Lamp,Office
+167,4976,I received a different colour.,Order Fulfillment,Earbuds,Audio
+168,149,Great value for money.,Positive Feedback,Headphones,Audio
+169,3001,My order arrived three days late.,Delivery,Fan,Cooling
+170,2420,Delivery was postponed twice.,Delivery,Fan,Cooling
+171,2206,Great value for money.,Positive Feedback,Cooler,Cooling
+172,4185,Excellent product quality.,Positive Feedback,Mouse,Office
+173,1220,The casing cracked during normal use.,Product Defect,Blender,Kitchen
+174,20,I would definitely purchase again.,Positive Feedback,Headphones,Audio
+175,1984,The product keeps switching off.,Product Defect,Cooler,Cooling
+176,3096,Excellent product quality.,Positive Feedback,Webcam,Office
+177,1536,Delivery was postponed twice.,Delivery,Earbuds,Audio
+178,4022,The product keeps switching off.,Product Defect,Blender,Kitchen
+179,1278,Great value for money.,Positive Feedback,Air Fryer,Kitchen
+180,2039,I would definitely purchase again.,Positive Feedback,Kettle,Kitchen
+181,461,I was charged twice.,Billing,Keyboard,Office
+182,4667,My refund is still pending.,Billing,Blender,Kitchen
+183,2492,Great value for money.,Positive Feedback,Speaker,Audio
+184,842,The casing cracked during normal use.,Product Defect,Earbuds,Audio
+185,353,Everything works perfectly.,Positive Feedback,Fan,Cooling
+186,940,Great value for money.,Positive Feedback,Keyboard,Office
+187,2082,My order arrived three days late.,Delivery,Air Fryer,Kitchen
+188,4080,Everything works perfectly.,Positive Feedback,Kettle,Kitchen
+189,1518,Great value for money.,Positive Feedback,Fan,Cooling
+190,3153,I am very satisfied with my purchase.,Positive Feedback,Blender,Kitchen
+191,3284,I am very satisfied with my purchase.,Positive Feedback,Blender,Kitchen
+192,3525,Excellent product quality.,Positive Feedback,Lamp,Office
+193,3346,My order arrived three days late.,Delivery,Lamp,Office
+194,4842,Everything works perfectly.,Positive Feedback,Kettle,Kitchen
+195,3855,It overheats within minutes.,Product Defect,Headphones,Audio
+196,1797,Great value for money.,Positive Feedback,Webcam,Office
+197,1709,Great value for money.,Positive Feedback,Blender,Kitchen
+198,3615,I am very satisfied with my purchase.,Positive Feedback,Lamp,Office
+199,4097,I was charged twice.,Billing,Fan,Cooling
+200,333,I am very satisfied with my purchase.,Positive Feedback,Fan,Cooling
+201,1722,I am very satisfied with my purchase.,Positive Feedback,Blender,Kitchen
+202,1781,Part of my order was missing.,Order Fulfillment,Lamp,Office
+203,2244,Excellent product quality.,Positive Feedback,Air Fryer,Kitchen
+204,663,Excellent product quality.,Positive Feedback,Headphones,Audio
+205,4652,Delivery was postponed twice.,Delivery,Keyboard,Office
+206,4011,The parcel arrived at the wrong address.,Delivery,Earbuds,Audio
+207,954,Excellent product quality.,Positive Feedback,Earbuds,Audio
+208,749,The parcel arrived at the wrong address.,Delivery,Blender,Kitchen
+209,4874,The invoice amount is incorrect.,Billing,Speaker,Audio
+210,4852,Excellent product quality.,Positive Feedback,Speaker,Audio
+211,1294,I am very satisfied with my purchase.,Positive Feedback,Fan,Cooling
+212,263,Tracking stopped updating.,Delivery,Speaker,Audio
+213,4655,I would definitely purchase again.,Positive Feedback,Mouse,Office
+214,305,It overheats within minutes.,Product Defect,Earbuds,Audio
+215,3854,Tracking stopped updating.,Delivery,Air Fryer,Kitchen
+216,2123,The power button is broken.,Product Defect,Speaker,Audio
+217,2746,The invoice amount is incorrect.,Billing,Blender,Kitchen
+218,3499,I would definitely purchase again.,Positive Feedback,Webcam,Office
+219,4420,The power button is broken.,Product Defect,Headphones,Audio
+220,331,I was charged an additional fee.,Billing,Earbuds,Audio
+221,105,Great value for money.,Positive Feedback,Air Fryer,Kitchen
+222,2920,Everything works perfectly.,Positive Feedback,Headphones,Audio
+223,3337,I would definitely purchase again.,Positive Feedback,Fan,Cooling
+224,3759,The courier never contacted me.,Delivery,Keyboard,Office
+225,2700,The courier never contacted me.,Delivery,Blender,Kitchen
+226,3898,The box was empty.,Order Fulfillment,Kettle,Kitchen
+227,3375,I received a different colour.,Order Fulfillment,Air Fryer,Kitchen
+228,3636,Everything works perfectly.,Positive Feedback,Fan,Cooling
+229,1920,My order arrived three days late.,Delivery,Lamp,Office
+230,3471,The casing cracked during normal use.,Product Defect,Earbuds,Audio
+231,3981,My order arrived three days late.,Delivery,Blender,Kitchen
+232,1612,Everything works perfectly.,Positive Feedback,Cooler,Cooling
+233,38,I would definitely purchase again.,Positive Feedback,Air Fryer,Kitchen
+234,807,Great value for money.,Positive Feedback,Speaker,Audio
+235,4600,My order arrived three days late.,Delivery,Headphones,Audio
+236,2512,I would definitely purchase again.,Positive Feedback,Headphones,Audio
+237,122,Delivery was postponed twice.,Delivery,Keyboard,Office
+238,3476,Tracking stopped updating.,Delivery,Keyboard,Office
+239,491,Great value for money.,Positive Feedback,Cooler,Cooling
+240,2372,The product stopped working after two days.,Product Defect,Earbuds,Audio
+241,198,I would definitely purchase again.,Positive Feedback,Cooler,Cooling
+242,4284,I am very satisfied with my purchase.,Positive Feedback,Kettle,Kitchen
+243,4835,The parcel arrived at the wrong address.,Delivery,Keyboard,Office
+244,4906,Great value for money.,Positive Feedback,Fan,Cooling
+245,523,It overheats within minutes.,Product Defect,Mouse,Office
+246,1005,Everything works perfectly.,Positive Feedback,Lamp,Office
+247,3259,The casing cracked during normal use.,Product Defect,Kettle,Kitchen
+248,3442,Great value for money.,Positive Feedback,Cooler,Cooling
+249,587,I am very satisfied with my purchase.,Positive Feedback,Kettle,Kitchen
+250,4682,The product keeps switching off.,Product Defect,Webcam,Office
+251,2773,I would definitely purchase again.,Positive Feedback,Earbuds,Audio
+252,2725,Everything works perfectly.,Positive Feedback,Mouse,Office
+253,134,Excellent product quality.,Positive Feedback,Fan,Cooling
+254,3549,I would definitely purchase again.,Positive Feedback,Webcam,Office
+255,1233,I am very satisfied with my purchase.,Positive Feedback,Mouse,Office
+256,2438,The power button is broken.,Product Defect,Earbuds,Audio
+257,3865,I was charged twice.,Billing,Speaker,Audio
+258,3460,The parcel arrived at the wrong address.,Delivery,Headphones,Audio
+259,1824,I would definitely purchase again.,Positive Feedback,Webcam,Office
+260,4240,I am very satisfied with my purchase.,Positive Feedback,Speaker,Audio
+261,1671,Part of my order was missing.,Order Fulfillment,Headphones,Audio
+262,2480,Excellent product quality.,Positive Feedback,Cooler,Cooling
+263,1114,Everything works perfectly.,Positive Feedback,Speaker,Audio
+264,1043,I received the wrong product.,Order Fulfillment,Fan,Cooling
+265,161,Delivery was postponed twice.,Delivery,Speaker,Audio
+266,2895,My refund is still pending.,Billing,Lamp,Office
+267,193,I am very satisfied with my purchase.,Positive Feedback,Mouse,Office
+268,4524,Great value for money.,Positive Feedback,Cooler,Cooling
+269,2640,Everything works perfectly.,Positive Feedback,Headphones,Audio
+270,51,I was charged an additional fee.,Billing,Cooler,Cooling
+271,2520,My order arrived three days late.,Delivery,Webcam,Office
+272,346,Excellent product quality.,Positive Feedback,Mouse,Office
+273,1268,I am very satisfied with my purchase.,Positive Feedback,Earbuds,Audio
+274,321,Everything works perfectly.,Positive Feedback,Mouse,Office
+275,4112,The parcel arrived at the wrong address.,Delivery,Kettle,Kitchen
+276,2517,Excellent product quality.,Positive Feedback,Lamp,Office
+277,4891,I am very satisfied with my purchase.,Positive Feedback,Blender,Kitchen
+278,3544,Excellent product quality.,Positive Feedback,Fan,Cooling
+279,1202,I was charged an additional fee.,Billing,Earbuds,Audio
+280,2761,Everything works perfectly.,Positive Feedback,Earbuds,Audio
+281,4854,Everything works perfectly.,Positive Feedback,Speaker,Audio
+282,2989,I would definitely purchase again.,Positive Feedback,Mouse,Office
+283,1182,The product stopped working after two days.,Product Defect,Fan,Cooling
+284,166,Excellent product quality.,Positive Feedback,Mouse,Office
+285,2443,I would definitely purchase again.,Positive Feedback,Air Fryer,Kitchen
+286,3092,The casing cracked during normal use.,Product Defect,Speaker,Audio
+287,2265,The power button is broken.,Product Defect,Cooler,Cooling
+288,4915,Everything works perfectly.,Positive Feedback,Kettle,Kitchen
+289,3151,Great value for money.,Positive Feedback,Air Fryer,Kitchen
+290,2740,Everything works perfectly.,Positive Feedback,Cooler,Cooling
+291,3772,I am very satisfied with my purchase.,Positive Feedback,Fan,Cooling
+292,2986,Great value for money.,Positive Feedback,Mouse,Office
+293,4930,Delivery was postponed twice.,Delivery,Mouse,Office
+294,541,Great value for money.,Positive Feedback,Mouse,Office
+295,892,Everything works perfectly.,Positive Feedback,Webcam,Office
+296,648,My refund is still pending.,Billing,Headphones,Audio
+297,2996,I received a different colour.,Order Fulfillment,Cooler,Cooling
+298,4887,The invoice amount is incorrect.,Billing,Blender,Kitchen
+299,1357,The parcel arrived at the wrong address.,Delivery,Air Fryer,Kitchen
+300,603,I would definitely purchase again.,Positive Feedback,Speaker,Audio
+301,389,The parcel arrived at the wrong address.,Delivery,Lamp,Office
+302,2447,The product keeps switching off.,Product Defect,Headphones,Audio
+303,2505,Excellent product quality.,Positive Feedback,Blender,Kitchen
+304,1674,Excellent product quality.,Positive Feedback,Keyboard,Office
+305,22,It overheats within minutes.,Product Defect,Lamp,Office
+306,1282,I am very satisfied with my purchase.,Positive Feedback,Kettle,Kitchen
+307,1345,Delivery was postponed twice.,Delivery,Blender,Kitchen
+308,946,Everything works perfectly.,Positive Feedback,Blender,Kitchen
+309,4912,I am very satisfied with my purchase.,Positive Feedback,Kettle,Kitchen
+310,2805,The courier never contacted me.,Delivery,Mouse,Office
+311,3904,Everything works perfectly.,Positive Feedback,Lamp,Office
+312,3988,Great value for money.,Positive Feedback,Air Fryer,Kitchen
+313,4496,The invoice amount is incorrect.,Billing,Keyboard,Office
+314,2675,I am very satisfied with my purchase.,Positive Feedback,Lamp,Office
+315,2416,The casing cracked during normal use.,Product Defect,Headphones,Audio
+316,3281,Excellent product quality.,Positive Feedback,Kettle,Kitchen
+317,3237,Everything works perfectly.,Positive Feedback,Cooler,Cooling
+318,324,Great value for money.,Positive Feedback,Mouse,Office
+319,4679,Excellent product quality.,Positive Feedback,Cooler,Cooling
+320,1913,I am very satisfied with my purchase.,Positive Feedback,Keyboard,Office
+321,81,My discount was not applied.,Billing,Cooler,Cooling
+322,1055,I am very satisfied with my purchase.,Positive Feedback,Cooler,Cooling
+323,1038,Great value for money.,Positive Feedback,Air Fryer,Kitchen
+324,3080,Everything works perfectly.,Positive Feedback,Keyboard,Office
+325,2982,An accessory was missing.,Order Fulfillment,Headphones,Audio
+326,3825,I was charged an additional fee.,Billing,Cooler,Cooling
+327,983,The casing cracked during normal use.,Product Defect,Fan,Cooling
+328,3671,Excellent product quality.,Positive Feedback,Fan,Cooling
+329,1834,Tracking stopped updating.,Delivery,Blender,Kitchen
+330,3973,I am very satisfied with my purchase.,Positive Feedback,Air Fryer,Kitchen
+331,724,I received a different colour.,Order Fulfillment,Headphones,Audio
+332,4482,I am very satisfied with my purchase.,Positive Feedback,Kettle,Kitchen
+333,2170,The product keeps switching off.,Product Defect,Lamp,Office
+334,4819,The power button is broken.,Product Defect,Earbuds,Audio
+335,70,I am very satisfied with my purchase.,Positive Feedback,Lamp,Office
+336,2333,Tracking stopped updating.,Delivery,Mouse,Office
+337,4067,I am very satisfied with my purchase.,Positive Feedback,Headphones,Audio
+338,877,I would definitely purchase again.,Positive Feedback,Keyboard,Office
+339,356,The power button is broken.,Product Defect,Mouse,Office
+340,1658,I am very satisfied with my purchase.,Positive Feedback,Earbuds,Audio
+341,797,My refund is still pending.,Billing,Earbuds,Audio
+342,3086,The casing cracked during normal use.,Product Defect,Kettle,Kitchen
+343,3367,The product stopped working after two days.,Product Defect,Blender,Kitchen
+344,2379,The power button is broken.,Product Defect,Headphones,Audio
+345,475,Excellent product quality.,Positive Feedback,Air Fryer,Kitchen
+346,4166,The parcel arrived at the wrong address.,Delivery,Kettle,Kitchen
+347,1567,My refund is still pending.,Billing,Air Fryer,Kitchen
+348,235,The product stopped working after two days.,Product Defect,Lamp,Office
+349,4036,The product keeps switching off.,Product Defect,Blender,Kitchen
+350,4407,The courier never contacted me.,Delivery,Keyboard,Office
+351,1160,The power button is broken.,Product Defect,Kettle,Kitchen
+352,2964,I would definitely purchase again.,Positive Feedback,Air Fryer,Kitchen
+353,2336,I would definitely purchase again.,Positive Feedback,Headphones,Audio
+354,3274,It overheats within minutes.,Product Defect,Cooler,Cooling
+355,1542,I received the wrong product.,Order Fulfillment,Kettle,Kitchen
+356,215,Delivery was postponed twice.,Delivery,Headphones,Audio
+357,1951,Excellent product quality.,Positive Feedback,Keyboard,Office
+358,4405,The power button is broken.,Product Defect,Keyboard,Office
+359,2462,Part of my order was missing.,Order Fulfillment,Webcam,Office
+360,1450,Great value for money.,Positive Feedback,Mouse,Office
+361,1295,Excellent product quality.,Positive Feedback,Speaker,Audio
+362,740,Everything works perfectly.,Positive Feedback,Air Fryer,Kitchen
+363,3361,Everything works perfectly.,Positive Feedback,Mouse,Office
+364,4161,Everything works perfectly.,Positive Feedback,Webcam,Office
+365,1547,The invoice amount is incorrect.,Billing,Keyboard,Office
+366,2602,My refund is still pending.,Billing,Blender,Kitchen
+367,3781,Delivery was postponed twice.,Delivery,Mouse,Office
+368,108,I would definitely purchase again.,Positive Feedback,Speaker,Audio
+369,156,Everything works perfectly.,Positive Feedback,Cooler,Cooling
+370,2753,I am very satisfied with my purchase.,Positive Feedback,Cooler,Cooling
+371,4454,I received the wrong product.,Order Fulfillment,Air Fryer,Kitchen
+372,1786,My refund is still pending.,Billing,Mouse,Office
+373,2550,Everything works perfectly.,Positive Feedback,Keyboard,Office
+374,920,The casing cracked during normal use.,Product Defect,Headphones,Audio
+375,1177,Part of my order was missing.,Order Fulfillment,Headphones,Audio
+376,1892,My refund is still pending.,Billing,Headphones,Audio
+377,3943,The power button is broken.,Product Defect,Earbuds,Audio
+378,765,I would definitely purchase again.,Positive Feedback,Air Fryer,Kitchen
+379,4121,The casing cracked during normal use.,Product Defect,Headphones,Audio
+380,1039,The parcel arrived at the wrong address.,Delivery,Air Fryer,Kitchen
+381,560,I would definitely purchase again.,Positive Feedback,Kettle,Kitchen
+382,1605,I would definitely purchase again.,Positive Feedback,Speaker,Audio
+383,1152,I am very satisfied with my purchase.,Positive Feedback,Earbuds,Audio
+384,891,Tracking stopped updating.,Delivery,Lamp,Office
+385,4239,The courier never contacted me.,Delivery,Kettle,Kitchen
+386,3597,The parcel arrived at the wrong address.,Delivery,Keyboard,Office
+387,508,Part of my order was missing.,Order Fulfillment,Blender,Kitchen
+388,4770,Everything works perfectly.,Positive Feedback,Kettle,Kitchen
+389,4087,Great value for money.,Positive Feedback,Cooler,Cooling
+390,1853,Excellent product quality.,Positive Feedback,Webcam,Office
+391,3863,My order arrived three days late.,Delivery,Mouse,Office
+392,167,I received a different colour.,Order Fulfillment,Mouse,Office
+393,2604,I would definitely purchase again.,Positive Feedback,Mouse,Office
+394,2323,I received the wrong product.,Order Fulfillment,Blender,Kitchen
+395,1552,I received a different colour.,Order Fulfillment,Cooler,Cooling
+396,890,It overheats within minutes.,Product Defect,Air Fryer,Kitchen
+397,3970,Everything works perfectly.,Positive Feedback,Keyboard,Office
+398,4938,Tracking stopped updating.,Delivery,Keyboard,Office
+399,222,I would definitely purchase again.,Positive Feedback,Lamp,Office
+400,622,Everything works perfectly.,Positive Feedback,Webcam,Office
+401,4219,The casing cracked during normal use.,Product Defect,Mouse,Office
+402,264,I would definitely purchase again.,Positive Feedback,Speaker,Audio
+403,4449,My order arrived three days late.,Delivery,Cooler,Cooling
+404,1075,It overheats within minutes.,Product Defect,Headphones,Audio
+405,2078,The power button is broken.,Product Defect,Headphones,Audio
+406,2340,Everything works perfectly.,Positive Feedback,Keyboard,Office
+407,925,The product stopped working after two days.,Product Defect,Keyboard,Office
+408,4974,I was charged an additional fee.,Billing,Kettle,Kitchen
+409,4662,I am very satisfied with my purchase.,Positive Feedback,Webcam,Office
+410,419,Everything works perfectly.,Positive Feedback,Mouse,Office
+411,987,I was charged an additional fee.,Billing,Blender,Kitchen
+412,2936,Everything works perfectly.,Positive Feedback,Earbuds,Audio
+413,2689,The casing cracked during normal use.,Product Defect,Earbuds,Audio
+414,4603,It overheats within minutes.,Product Defect,Earbuds,Audio
+415,2747,Great value for money.,Positive Feedback,Kettle,Kitchen
+416,430,The parcel arrived at the wrong address.,Delivery,Headphones,Audio
+417,829,The box was empty.,Order Fulfillment,Earbuds,Audio
+418,1598,Great value for money.,Positive Feedback,Kettle,Kitchen
+419,552,I received a different colour.,Order Fulfillment,Air Fryer,Kitchen
+420,1587,Great value for money.,Positive Feedback,Headphones,Audio
+421,1645,The product keeps switching off.,Product Defect,Air Fryer,Kitchen
+422,4672,Delivery was postponed twice.,Delivery,Fan,Cooling
+423,3051,The product stopped working after two days.,Product Defect,Lamp,Office
+424,2305,My order arrived three days late.,Delivery,Air Fryer,Kitchen
+425,414,The courier never contacted me.,Delivery,Headphones,Audio
+426,1858,Everything works perfectly.,Positive Feedback,Speaker,Audio
+427,1140,Everything works perfectly.,Positive Feedback,Earbuds,Audio
+428,1296,I am very satisfied with my purchase.,Positive Feedback,Air Fryer,Kitchen
+429,3358,I am very satisfied with my purchase.,Positive Feedback,Lamp,Office
+430,3938,The product keeps switching off.,Product Defect,Earbuds,Audio
+431,2425,Everything works perfectly.,Positive Feedback,Air Fryer,Kitchen
+432,2292,The power button is broken.,Product Defect,Fan,Cooling
+433,4918,The power button is broken.,Product Defect,Headphones,Audio
+434,4685,I was charged an additional fee.,Billing,Headphones,Audio
+435,1426,I would definitely purchase again.,Positive Feedback,Keyboard,Office
+436,2219,The product stopped working after two days.,Product Defect,Speaker,Audio
+437,210,The product keeps switching off.,Product Defect,Earbuds,Audio
+438,1131,My order arrived three days late.,Delivery,Webcam,Office
+439,780,Excellent product quality.,Positive Feedback,Air Fryer,Kitchen
+440,4829,Great value for money.,Positive Feedback,Air Fryer,Kitchen
+441,3024,I received a different colour.,Order Fulfillment,Earbuds,Audio
+442,1576,I received the wrong product.,Order Fulfillment,Kettle,Kitchen
+443,2216,I am very satisfied with my purchase.,Positive Feedback,Air Fryer,Kitchen
+444,3678,I am very satisfied with my purchase.,Positive Feedback,Blender,Kitchen
+445,1132,The box was empty.,Order Fulfillment,Kettle,Kitchen
+446,1734,Everything works perfectly.,Positive Feedback,Mouse,Office
+447,3670,I would definitely purchase again.,Positive Feedback,Kettle,Kitchen
+448,2754,I am very satisfied with my purchase.,Positive Feedback,Air Fryer,Kitchen
+449,4614,I would definitely purchase again.,Positive Feedback,Mouse,Office
+450,2561,The invoice amount is incorrect.,Billing,Blender,Kitchen
+451,80,Great value for money.,Positive Feedback,Blender,Kitchen
+452,3166,Delivery was postponed twice.,Delivery,Fan,Cooling
+453,2969,I would definitely purchase again.,Positive Feedback,Earbuds,Audio
+454,4115,I would definitely purchase again.,Positive Feedback,Webcam,Office
+455,2929,The product stopped working after two days.,Product Defect,Blender,Kitchen
+456,3700,Great value for money.,Positive Feedback,Speaker,Audio
+457,2161,Great value for money.,Positive Feedback,Kettle,Kitchen
+458,4862,I would definitely purchase again.,Positive Feedback,Webcam,Office
+459,4268,Tracking stopped updating.,Delivery,Speaker,Audio
+460,184,My discount was not applied.,Billing,Cooler,Cooling
+461,4962,Great value for money.,Positive Feedback,Speaker,Audio
+462,3539,Part of my order was missing.,Order Fulfillment,Blender,Kitchen
+463,3978,Great value for money.,Positive Feedback,Speaker,Audio
+464,2935,I am very satisfied with my purchase.,Positive Feedback,Speaker,Audio
+465,2854,I am very satisfied with my purchase.,Positive Feedback,Lamp,Office
+466,3504,I would definitely purchase again.,Positive Feedback,Headphones,Audio
+467,4715,Great value for money.,Positive Feedback,Keyboard,Office
+468,615,The parcel arrived at the wrong address.,Delivery,Headphones,Audio
+469,4725,Tracking stopped updating.,Delivery,Blender,Kitchen
+470,1164,The box was empty.,Order Fulfillment,Headphones,Audio
+471,4678,Excellent product quality.,Positive Feedback,Blender,Kitchen
+472,4565,Everything works perfectly.,Positive Feedback,Headphones,Audio
+473,92,Great value for money.,Positive Feedback,Headphones,Audio
+474,326,Everything works perfectly.,Positive Feedback,Kettle,Kitchen
+475,3229,The parcel arrived at the wrong address.,Delivery,Earbuds,Audio
+476,4438,I would definitely purchase again.,Positive Feedback,Kettle,Kitchen
+477,2963,Everything works perfectly.,Positive Feedback,Headphones,Audio
+478,4337,It overheats within minutes.,Product Defect,Headphones,Audio
+479,810,The casing cracked during normal use.,Product Defect,Earbuds,Audio
+480,796,I would definitely purchase again.,Positive Feedback,Kettle,Kitchen
+481,592,My refund is still pending.,Billing,Headphones,Audio
+482,4964,Everything works perfectly.,Positive Feedback,Headphones,Audio
+483,136,Tracking stopped updating.,Delivery,Headphones,Audio
+484,169,The courier never contacted me.,Delivery,Headphones,Audio
+485,1322,The parcel arrived at the wrong address.,Delivery,Keyboard,Office
+486,2211,Everything works perfectly.,Positive Feedback,Fan,Cooling
+487,4094,I was charged an additional fee.,Billing,Headphones,Audio
+488,660,I am very satisfied with my purchase.,Positive Feedback,Keyboard,Office
+489,3040,The power button is broken.,Product Defect,Keyboard,Office
+490,3492,My refund is still pending.,Billing,Blender,Kitchen
+491,2118,I was charged an additional fee.,Billing,Cooler,Cooling
+492,4568,The box was empty.,Order Fulfillment,Mouse,Office
+493,4295,The product stopped working after two days.,Product Defect,Lamp,Office
+494,4731,The product stopped working after two days.,Product Defect,Mouse,Office
+495,10,Everything works perfectly.,Positive Feedback,Air Fryer,Kitchen
+496,596,The courier never contacted me.,Delivery,Headphones,Audio
+497,2027,Excellent product quality.,Positive Feedback,Speaker,Audio
+498,4429,The parcel arrived at the wrong address.,Delivery,Mouse,Office
+499,3698,Tracking stopped updating.,Delivery,Lamp,Office
+500,1922,Everything works perfectly.,Positive Feedback,Mouse,Office
+501,3225,Everything works perfectly.,Positive Feedback,Keyboard,Office
+502,3154,The box was empty.,Order Fulfillment,Cooler,Cooling
+503,2428,Excellent product quality.,Positive Feedback,Keyboard,Office
+504,4724,The product keeps switching off.,Product Defect,Kettle,Kitchen
+505,3547,It overheats within minutes.,Product Defect,Keyboard,Office
+506,3217,I would definitely purchase again.,Positive Feedback,Lamp,Office
+507,1663,My order arrived three days late.,Delivery,Air Fryer,Kitchen
+508,4228,An accessory was missing.,Order Fulfillment,Mouse,Office
+509,4813,It overheats within minutes.,Product Defect,Headphones,Audio
+510,347,The courier never contacted me.,Delivery,Kettle,Kitchen
+511,4793,Everything works perfectly.,Positive Feedback,Cooler,Cooling
+512,1413,Great value for money.,Positive Feedback,Cooler,Cooling
+513,1437,I received a different colour.,Order Fulfillment,Earbuds,Audio
+514,3383,Excellent product quality.,Positive Feedback,Blender,Kitchen
+515,2716,Excellent product quality.,Positive Feedback,Webcam,Office
+516,1458,Tracking stopped updating.,Delivery,Fan,Cooling
+517,2259,The parcel arrived at the wrong address.,Delivery,Fan,Cooling
+518,203,I am very satisfied with my purchase.,Positive Feedback,Lamp,Office
+519,224,The power button is broken.,Product Defect,Cooler,Cooling
+520,454,Everything works perfectly.,Positive Feedback,Lamp,Office
+521,1888,Everything works perfectly.,Positive Feedback,Keyboard,Office
+522,343,The courier never contacted me.,Delivery,Earbuds,Audio
+523,4620,Great value for money.,Positive Feedback,Keyboard,Office
+524,186,Excellent product quality.,Positive Feedback,Air Fryer,Kitchen
+525,1362,It overheats within minutes.,Product Defect,Air Fryer,Kitchen
+526,3265,Everything works perfectly.,Positive Feedback,Air Fryer,Kitchen
+527,3594,The casing cracked during normal use.,Product Defect,Mouse,Office
+528,3681,My order arrived three days late.,Delivery,Headphones,Audio
+529,1883,Tracking stopped updating.,Delivery,Webcam,Office
+530,4323,Everything works perfectly.,Positive Feedback,Lamp,Office
+531,232,The parcel arrived at the wrong address.,Delivery,Blender,Kitchen
+532,3634,Tracking stopped updating.,Delivery,Fan,Cooling
+533,96,Everything works perfectly.,Positive Feedback,Cooler,Cooling
+534,880,Excellent product quality.,Positive Feedback,Speaker,Audio
+535,2060,I would definitely purchase again.,Positive Feedback,Speaker,Audio
+536,4338,Part of my order was missing.,Order Fulfillment,Earbuds,Audio
+537,3219,Delivery was postponed twice.,Delivery,Webcam,Office
+538,4305,Great value for money.,Positive Feedback,Webcam,Office
+539,1996,Tracking stopped updating.,Delivery,Headphones,Audio
+540,1653,I was charged an additional fee.,Billing,Kettle,Kitchen
+541,3551,The parcel arrived at the wrong address.,Delivery,Webcam,Office
+542,199,The casing cracked during normal use.,Product Defect,Speaker,Audio
+543,1795,I received a different colour.,Order Fulfillment,Headphones,Audio
+544,479,Delivery was postponed twice.,Delivery,Webcam,Office
+545,4581,Everything works perfectly.,Positive Feedback,Earbuds,Audio
+546,3968,My order arrived three days late.,Delivery,Lamp,Office
+547,695,Great value for money.,Positive Feedback,Cooler,Cooling
+548,4253,I am very satisfied with my purchase.,Positive Feedback,Cooler,Cooling
+549,1247,I am very satisfied with my purchase.,Positive Feedback,Keyboard,Office
+550,207,I would definitely purchase again.,Positive Feedback,Fan,Cooling
+551,2401,Great value for money.,Positive Feedback,Mouse,Office
+552,3357,My order arrived three days late.,Delivery,Headphones,Audio
+553,313,Excellent product quality.,Positive Feedback,Headphones,Audio
+554,408,The parcel arrived at the wrong address.,Delivery,Air Fryer,Kitchen
+555,3556,The power button is broken.,Product Defect,Cooler,Cooling
+556,301,The courier never contacted me.,Delivery,Webcam,Office
+557,3701,The invoice amount is incorrect.,Billing,Blender,Kitchen
+558,1498,The courier never contacted me.,Delivery,Fan,Cooling
+559,4457,Tracking stopped updating.,Delivery,Earbuds,Audio
+560,887,My order arrived three days late.,Delivery,Fan,Cooling
+561,2148,I am very satisfied with my purchase.,Positive Feedback,Fan,Cooling
+562,1983,The product stopped working after two days.,Product Defect,Earbuds,Audio
+563,409,Everything works perfectly.,Positive Feedback,Air Fryer,Kitchen
+564,3924,I was charged an additional fee.,Billing,Earbuds,Audio
+565,243,Everything works perfectly.,Positive Feedback,Kettle,Kitchen
+566,3574,Delivery was postponed twice.,Delivery,Headphones,Audio
+567,1224,The product stopped working after two days.,Product Defect,Headphones,Audio
+568,3249,I received the wrong product.,Order Fulfillment,Lamp,Office
+569,2704,The courier never contacted me.,Delivery,Blender,Kitchen
+570,513,I am very satisfied with my purchase.,Positive Feedback,Blender,Kitchen
+571,2098,I am very satisfied with my purchase.,Positive Feedback,Lamp,Office
+572,611,Everything works perfectly.,Positive Feedback,Headphones,Audio
+573,2980,Great value for money.,Positive Feedback,Lamp,Office
+574,4983,Everything works perfectly.,Positive Feedback,Speaker,Audio
+575,2730,I was charged twice.,Billing,Fan,Cooling
+576,1059,The product stopped working after two days.,Product Defect,Mouse,Office
+577,2187,Excellent product quality.,Positive Feedback,Blender,Kitchen
+578,446,Excellent product quality.,Positive Feedback,Fan,Cooling
+579,2779,Excellent product quality.,Positive Feedback,Webcam,Office
+580,4760,I am very satisfied with my purchase.,Positive Feedback,Webcam,Office
+581,3844,I am very satisfied with my purchase.,Positive Feedback,Fan,Cooling
+582,742,I would definitely purchase again.,Positive Feedback,Blender,Kitchen
+583,2398,I am very satisfied with my purchase.,Positive Feedback,Speaker,Audio
+584,822,The power button is broken.,Product Defect,Air Fryer,Kitchen
+585,3278,I was charged an additional fee.,Billing,Kettle,Kitchen
+586,211,I would definitely purchase again.,Positive Feedback,Kettle,Kitchen
+587,1393,I would definitely purchase again.,Positive Feedback,Keyboard,Office
+588,3168,I am very satisfied with my purchase.,Positive Feedback,Speaker,Audio
+589,352,The courier never contacted me.,Delivery,Lamp,Office
+590,4727,It overheats within minutes.,Product Defect,Mouse,Office
+591,1991,Great value for money.,Positive Feedback,Earbuds,Audio
+592,4252,I would definitely purchase again.,Positive Feedback,Mouse,Office
+593,1800,I would definitely purchase again.,Positive Feedback,Mouse,Office
+594,126,Excellent product quality.,Positive Feedback,Mouse,Office
+595,2682,I would definitely purchase again.,Positive Feedback,Speaker,Audio
+596,1215,Excellent product quality.,Positive Feedback,Kettle,Kitchen
+597,4520,Everything works perfectly.,Positive Feedback,Fan,Cooling
+598,1206,Excellent product quality.,Positive Feedback,Keyboard,Office
+599,3122,Great value for money.,Positive Feedback,Earbuds,Audio
+600,2035,The courier never contacted me.,Delivery,Webcam,Office
+601,4232,The courier never contacted me.,Delivery,Air Fryer,Kitchen
+602,3735,I am very satisfied with my purchase.,Positive Feedback,Earbuds,Audio
+603,4991,Excellent product quality.,Positive Feedback,Kettle,Kitchen
+604,3099,Everything works perfectly.,Positive Feedback,Air Fryer,Kitchen
+605,2967,Excellent product quality.,Positive Feedback,Keyboard,Office
+606,4742,I would definitely purchase again.,Positive Feedback,Cooler,Cooling
+607,3918,Great value for money.,Positive Feedback,Keyboard,Office
+608,4722,The product keeps switching off.,Product Defect,Air Fryer,Kitchen
+609,793,I would definitely purchase again.,Positive Feedback,Cooler,Cooling
+610,1557,I would definitely purchase again.,Positive Feedback,Fan,Cooling
+611,4823,Excellent product quality.,Positive Feedback,Speaker,Audio
+612,4478,The casing cracked during normal use.,Product Defect,Cooler,Cooling
+613,500,Great value for money.,Positive Feedback,Lamp,Office
+614,3997,It overheats within minutes.,Product Defect,Earbuds,Audio
+615,4696,The casing cracked during normal use.,Product Defect,Cooler,Cooling
+616,694,Excellent product quality.,Positive Feedback,Earbuds,Audio
+617,670,Excellent product quality.,Positive Feedback,Lamp,Office
+618,854,Great value for money.,Positive Feedback,Blender,Kitchen
+619,1765,I would definitely purchase again.,Positive Feedback,Fan,Cooling
+620,1150,The courier never contacted me.,Delivery,Kettle,Kitchen
+621,3408,Everything works perfectly.,Positive Feedback,Webcam,Office
+622,4629,The product keeps switching off.,Product Defect,Lamp,Office
+623,282,Part of my order was missing.,Order Fulfillment,Kettle,Kitchen
+624,4245,The casing cracked during normal use.,Product Defect,Headphones,Audio
+625,568,Great value for money.,Positive Feedback,Keyboard,Office
+626,1936,Excellent product quality.,Positive Feedback,Air Fryer,Kitchen
+627,4815,I am very satisfied with my purchase.,Positive Feedback,Fan,Cooling
+628,1125,Great value for money.,Positive Feedback,Mouse,Office
+629,882,The courier never contacted me.,Delivery,Cooler,Cooling
+630,2548,Excellent product quality.,Positive Feedback,Speaker,Audio
+631,4625,The invoice amount is incorrect.,Billing,Air Fryer,Kitchen
+632,2739,Everything works perfectly.,Positive Feedback,Cooler,Cooling
+633,2178,I am very satisfied with my purchase.,Positive Feedback,Keyboard,Office
+634,666,My refund is still pending.,Billing,Headphones,Audio
+635,2359,I would definitely purchase again.,Positive Feedback,Headphones,Audio
+636,4501,My discount was not applied.,Billing,Kettle,Kitchen
+637,2434,I would definitely purchase again.,Positive Feedback,Air Fryer,Kitchen
+638,4619,The parcel arrived at the wrong address.,Delivery,Headphones,Audio
+639,472,I am very satisfied with my purchase.,Positive Feedback,Lamp,Office
+640,3790,Delivery was postponed twice.,Delivery,Mouse,Office
+641,549,Great value for money.,Positive Feedback,Headphones,Audio
+642,390,I was charged an additional fee.,Billing,Earbuds,Audio
+643,3962,Everything works perfectly.,Positive Feedback,Speaker,Audio
+644,1848,Tracking stopped updating.,Delivery,Fan,Cooling
+645,4393,Everything works perfectly.,Positive Feedback,Air Fryer,Kitchen
+646,3890,Great value for money.,Positive Feedback,Air Fryer,Kitchen
+647,3833,Excellent product quality.,Positive Feedback,Webcam,Office
+648,4589,Delivery was postponed twice.,Delivery,Lamp,Office
+649,1149,Delivery was postponed twice.,Delivery,Air Fryer,Kitchen
+650,1308,Excellent product quality.,Positive Feedback,Blender,Kitchen
+651,3620,Delivery was postponed twice.,Delivery,Lamp,Office
+652,4795,Part of my order was missing.,Order Fulfillment,Fan,Cooling
+653,3067,I received the wrong product.,Order Fulfillment,Cooler,Cooling
+654,1304,Great value for money.,Positive Feedback,Blender,Kitchen
+655,1811,I am very satisfied with my purchase.,Positive Feedback,Kettle,Kitchen
+656,753,The product keeps switching off.,Product Defect,Kettle,Kitchen
+657,1104,I would definitely purchase again.,Positive Feedback,Air Fryer,Kitchen
+658,4209,Everything works perfectly.,Positive Feedback,Keyboard,Office
+659,1076,Excellent product quality.,Positive Feedback,Headphones,Audio
+660,2488,Tracking stopped updating.,Delivery,Keyboard,Office
+661,2971,I received a different colour.,Order Fulfillment,Lamp,Office
+662,3241,Great value for money.,Positive Feedback,Lamp,Office
+663,1784,My order arrived three days late.,Delivery,Headphones,Audio
+664,395,Everything works perfectly.,Positive Feedback,Speaker,Audio
+665,4103,I am very satisfied with my purchase.,Positive Feedback,Cooler,Cooling
+666,1397,The courier never contacted me.,Delivery,Headphones,Audio
+667,1656,The invoice amount is incorrect.,Billing,Fan,Cooling
+668,4513,The power button is broken.,Product Defect,Mouse,Office
+669,1344,The invoice amount is incorrect.,Billing,Lamp,Office
+670,939,Everything works perfectly.,Positive Feedback,Earbuds,Audio
+671,3928,Excellent product quality.,Positive Feedback,Lamp,Office
+672,1642,I would definitely purchase again.,Positive Feedback,Fan,Cooling
+673,3955,Great value for money.,Positive Feedback,Fan,Cooling
+674,2912,Excellent product quality.,Positive Feedback,Blender,Kitchen
+675,2686,Excellent product quality.,Positive Feedback,Lamp,Office
+676,3975,I was charged twice.,Billing,Lamp,Office
+677,2623,My refund is still pending.,Billing,Kettle,Kitchen
+678,370,Tracking stopped updating.,Delivery,Fan,Cooling
+679,2907,I am very satisfied with my purchase.,Positive Feedback,Keyboard,Office
+680,1878,I was charged twice.,Billing,Blender,Kitchen
+681,1232,The product stopped working after two days.,Product Defect,Lamp,Office
+682,3533,Great value for money.,Positive Feedback,Kettle,Kitchen
+683,3336,Excellent product quality.,Positive Feedback,Air Fryer,Kitchen
+684,1697,I was charged an additional fee.,Billing,Cooler,Cooling
+685,2450,The power button is broken.,Product Defect,Cooler,Cooling
+686,2979,The power button is broken.,Product Defect,Earbuds,Audio
+687,4263,Excellent product quality.,Positive Feedback,Mouse,Office
+688,4688,My order arrived three days late.,Delivery,Headphones,Audio
+689,2765,I would definitely purchase again.,Positive Feedback,Webcam,Office
+690,3802,It overheats within minutes.,Product Defect,Webcam,Office
+691,654,I am very satisfied with my purchase.,Positive Feedback,Headphones,Audio
+692,978,Great value for money.,Positive Feedback,Cooler,Cooling
+693,3602,Excellent product quality.,Positive Feedback,Lamp,Office
+694,1871,I was charged twice.,Billing,Keyboard,Office
+695,1370,I would definitely purchase again.,Positive Feedback,Kettle,Kitchen
+696,3724,Everything works perfectly.,Positive Feedback,Kettle,Kitchen
+697,1631,Great value for money.,Positive Feedback,Webcam,Office
+698,503,I am very satisfied with my purchase.,Positive Feedback,Keyboard,Office
+699,924,Everything works perfectly.,Positive Feedback,Mouse,Office
+700,1184,Everything works perfectly.,Positive Feedback,Blender,Kitchen
+701,3813,I would definitely purchase again.,Positive Feedback,Mouse,Office
+702,1481,Tracking stopped updating.,Delivery,Headphones,Audio
+703,16,The courier never contacted me.,Delivery,Earbuds,Audio
+704,2851,My order arrived three days late.,Delivery,Kettle,Kitchen
+705,3552,The casing cracked during normal use.,Product Defect,Earbuds,Audio
+706,3109,My order arrived three days late.,Delivery,Lamp,Office
+707,1638,The casing cracked during normal use.,Product Defect,Lamp,Office
+708,3410,I would definitely purchase again.,Positive Feedback,Earbuds,Audio
+709,400,My order arrived three days late.,Delivery,Earbuds,Audio
+710,2485,Excellent product quality.,Positive Feedback,Earbuds,Audio
+711,4766,I would definitely purchase again.,Positive Feedback,Blender,Kitchen
+712,2337,The box was empty.,Order Fulfillment,Speaker,Audio
+713,3441,The product keeps switching off.,Product Defect,Earbuds,Audio
+714,986,The product keeps switching off.,Product Defect,Earbuds,Audio
+715,3811,I would definitely purchase again.,Positive Feedback,Lamp,Office
+716,4909,Everything works perfectly.,Positive Feedback,Lamp,Office
+717,629,Great value for money.,Positive Feedback,Kettle,Kitchen
+718,2362,My discount was not applied.,Billing,Mouse,Office
+719,1578,Great value for money.,Positive Feedback,Headphones,Audio
+720,3177,Great value for money.,Positive Feedback,Fan,Cooling
+721,2613,Everything works perfectly.,Positive Feedback,Lamp,Office
+722,4289,It overheats within minutes.,Product Defect,Headphones,Audio
+723,1930,I would definitely purchase again.,Positive Feedback,Webcam,Office
+724,1001,Delivery was postponed twice.,Delivery,Fan,Cooling
+725,545,I am very satisfied with my purchase.,Positive Feedback,Air Fryer,Kitchen
+726,4199,The invoice amount is incorrect.,Billing,Blender,Kitchen
+727,2252,I am very satisfied with my purchase.,Positive Feedback,Headphones,Audio
+728,1346,I am very satisfied with my purchase.,Positive Feedback,Webcam,Office
+729,4310,The product stopped working after two days.,Product Defect,Earbuds,Audio
+730,997,I would definitely purchase again.,Positive Feedback,Kettle,Kitchen
+731,4005,I am very satisfied with my purchase.,Positive Feedback,Webcam,Office
+732,1244,Great value for money.,Positive Feedback,Speaker,Audio
+733,3401,The courier never contacted me.,Delivery,Cooler,Cooling
+734,2818,It overheats within minutes.,Product Defect,Mouse,Office
+735,561,The casing cracked during normal use.,Product Defect,Keyboard,Office
+736,437,The product keeps switching off.,Product Defect,Cooler,Cooling
+737,1349,Tracking stopped updating.,Delivery,Fan,Cooling
+738,1504,I received a different colour.,Order Fulfillment,Webcam,Office
+739,2324,I received a different colour.,Order Fulfillment,Lamp,Office
+740,4066,I would definitely purchase again.,Positive Feedback,Lamp,Office
+741,2870,The parcel arrived at the wrong address.,Delivery,Lamp,Office
+742,2961,Great value for money.,Positive Feedback,Earbuds,Audio
+743,2962,I was charged an additional fee.,Billing,Speaker,Audio
+744,1829,I am very satisfied with my purchase.,Positive Feedback,Air Fryer,Kitchen
+745,4004,Delivery was postponed twice.,Delivery,Blender,Kitchen
+746,3836,I was charged twice.,Billing,Lamp,Office
+747,2202,I am very satisfied with my purchase.,Positive Feedback,Lamp,Office
+748,1230,Everything works perfectly.,Positive Feedback,Earbuds,Audio
+749,4627,I would definitely purchase again.,Positive Feedback,Speaker,Audio
+750,910,It overheats within minutes.,Product Defect,Mouse,Office
+751,480,I am very satisfied with my purchase.,Positive Feedback,Headphones,Audio
+752,2869,I received the wrong product.,Order Fulfillment,Fan,Cooling
+753,1700,Excellent product quality.,Positive Feedback,Air Fryer,Kitchen
+754,1096,Great value for money.,Positive Feedback,Mouse,Office
+755,4387,Excellent product quality.,Positive Feedback,Lamp,Office
+756,2310,It overheats within minutes.,Product Defect,Keyboard,Office
+757,1423,The product stopped working after two days.,Product Defect,Speaker,Audio
+758,2821,Delivery was postponed twice.,Delivery,Mouse,Office
+759,4741,Tracking stopped updating.,Delivery,Fan,Cooling
+760,2576,I was charged an additional fee.,Billing,Blender,Kitchen
+761,1302,I would definitely purchase again.,Positive Feedback,Speaker,Audio
+762,4869,The box was empty.,Order Fulfillment,Lamp,Office
+763,4933,My discount was not applied.,Billing,Kettle,Kitchen
+764,1970,My refund is still pending.,Billing,Headphones,Audio
+765,3260,The casing cracked during normal use.,Product Defect,Earbuds,Audio
+766,1849,Everything works perfectly.,Positive Feedback,Fan,Cooling
+767,2301,My order arrived three days late.,Delivery,Keyboard,Office
+768,2713,Great value for money.,Positive Feedback,Headphones,Audio
+769,2771,The power button is broken.,Product Defect,Headphones,Audio
+770,3858,I would definitely purchase again.,Positive Feedback,Mouse,Office
+771,712,I am very satisfied with my purchase.,Positive Feedback,Mouse,Office
+772,1102,I would definitely purchase again.,Positive Feedback,Lamp,Office
+773,3302,Excellent product quality.,Positive Feedback,Mouse,Office
+774,4285,My order arrived three days late.,Delivery,Speaker,Audio
+775,1236,Great value for money.,Positive Feedback,Earbuds,Audio
+776,1774,It overheats within minutes.,Product Defect,Headphones,Audio
+777,2591,Everything works perfectly.,Positive Feedback,Blender,Kitchen
+778,3941,I was charged an additional fee.,Billing,Speaker,Audio
+779,957,I would definitely purchase again.,Positive Feedback,Keyboard,Office
+780,368,Excellent product quality.,Positive Feedback,Kettle,Kitchen
+781,4258,I would definitely purchase again.,Positive Feedback,Earbuds,Audio
+782,3405,Everything works perfectly.,Positive Feedback,Fan,Cooling
+783,1660,Excellent product quality.,Positive Feedback,Webcam,Office
+784,4017,I am very satisfied with my purchase.,Positive Feedback,Keyboard,Office
+785,250,The parcel arrived at the wrong address.,Delivery,Speaker,Audio
+786,4584,Everything works perfectly.,Positive Feedback,Webcam,Office
+787,1123,I am very satisfied with my purchase.,Positive Feedback,Keyboard,Office
+788,2645,I am very satisfied with my purchase.,Positive Feedback,Webcam,Office
+789,2376,Everything works perfectly.,Positive Feedback,Cooler,Cooling
+790,2775,I would definitely purchase again.,Positive Feedback,Fan,Cooling
+791,4428,I am very satisfied with my purchase.,Positive Feedback,Earbuds,Audio
+792,1563,The power button is broken.,Product Defect,Air Fryer,Kitchen
+793,1290,The power button is broken.,Product Defect,Mouse,Office
+794,833,Great value for money.,Positive Feedback,Lamp,Office
+795,575,The product stopped working after two days.,Product Defect,Lamp,Office
+796,3638,Everything works perfectly.,Positive Feedback,Headphones,Audio
+797,36,Delivery was postponed twice.,Delivery,Cooler,Cooling
+798,3699,The product stopped working after two days.,Product Defect,Mouse,Office
+799,4450,I would definitely purchase again.,Positive Feedback,Blender,Kitchen
+800,2693,The product keeps switching off.,Product Defect,Air Fryer,Kitchen
+801,3979,Great value for money.,Positive Feedback,Headphones,Audio
+802,2469,Everything works perfectly.,Positive Feedback,Webcam,Office
+803,3725,The product keeps switching off.,Product Defect,Earbuds,Audio
+804,3849,Delivery was postponed twice.,Delivery,Blender,Kitchen
+805,820,The box was empty.,Order Fulfillment,Headphones,Audio
+806,809,I received the wrong product.,Order Fulfillment,Blender,Kitchen
+807,2145,Everything works perfectly.,Positive Feedback,Webcam,Office
+808,4528,An accessory was missing.,Order Fulfillment,Kettle,Kitchen
+809,4122,The parcel arrived at the wrong address.,Delivery,Cooler,Cooling
+810,3032,Excellent product quality.,Positive Feedback,Lamp,Office
+811,2321,I am very satisfied with my purchase.,Positive Feedback,Speaker,Audio
+812,873,I would definitely purchase again.,Positive Feedback,Fan,Cooling
+813,1031,The casing cracked during normal use.,Product Defect,Earbuds,Audio
+814,4110,I am very satisfied with my purchase.,Positive Feedback,Earbuds,Audio
+815,1607,I would definitely purchase again.,Positive Feedback,Kettle,Kitchen
+816,1559,Part of my order was missing.,Order Fulfillment,Webcam,Office
+817,4871,The parcel arrived at the wrong address.,Delivery,Headphones,Audio
+818,862,Everything works perfectly.,Positive Feedback,Cooler,Cooling
+819,1637,Tracking stopped updating.,Delivery,Fan,Cooling
+820,3914,I am very satisfied with my purchase.,Positive Feedback,Earbuds,Audio
+821,252,I am very satisfied with my purchase.,Positive Feedback,Webcam,Office
+822,4372,Great value for money.,Positive Feedback,Kettle,Kitchen
+823,4953,Great value for money.,Positive Feedback,Headphones,Audio
+824,4108,Everything works perfectly.,Positive Feedback,Kettle,Kitchen
+825,452,Excellent product quality.,Positive Feedback,Cooler,Cooling
+826,188,Everything works perfectly.,Positive Feedback,Speaker,Audio
+827,2966,Everything works perfectly.,Positive Feedback,Cooler,Cooling
+828,3444,Tracking stopped updating.,Delivery,Blender,Kitchen
+829,3577,I am very satisfied with my purchase.,Positive Feedback,Keyboard,Office
+830,2481,The courier never contacted me.,Delivery,Keyboard,Office
+831,2343,It overheats within minutes.,Product Defect,Webcam,Office
+832,1585,It overheats within minutes.,Product Defect,Earbuds,Audio
+833,1146,Great value for money.,Positive Feedback,Kettle,Kitchen
+834,1924,I would definitely purchase again.,Positive Feedback,Blender,Kitchen
+835,3131,The parcel arrived at the wrong address.,Delivery,Fan,Cooling
+836,4687,Everything works perfectly.,Positive Feedback,Blender,Kitchen
+837,3433,My refund is still pending.,Billing,Speaker,Audio
+838,2727,I am very satisfied with my purchase.,Positive Feedback,Fan,Cooling
+839,1967,Delivery was postponed twice.,Delivery,Earbuds,Audio
+840,2991,Everything works perfectly.,Positive Feedback,Kettle,Kitchen
+841,748,Excellent product quality.,Positive Feedback,Kettle,Kitchen
+842,2234,Excellent product quality.,Positive Feedback,Lamp,Office
+843,1792,The power button is broken.,Product Defect,Earbuds,Audio
+844,3126,Great value for money.,Positive Feedback,Headphones,Audio
+845,4248,I would definitely purchase again.,Positive Feedback,Headphones,Audio
+846,3763,Delivery was postponed twice.,Delivery,Earbuds,Audio
+847,49,I would definitely purchase again.,Positive Feedback,Cooler,Cooling
+848,625,It overheats within minutes.,Product Defect,Earbuds,Audio
+849,2577,I would definitely purchase again.,Positive Feedback,Headphones,Audio
+850,3806,Great value for money.,Positive Feedback,Air Fryer,Kitchen
+851,3965,Great value for money.,Positive Feedback,Headphones,Audio
+852,1666,The casing cracked during normal use.,Product Defect,Air Fryer,Kitchen
+853,3800,The casing cracked during normal use.,Product Defect,Fan,Cooling
+854,4686,Excellent product quality.,Positive Feedback,Air Fryer,Kitchen
+855,2696,The product keeps switching off.,Product Defect,Cooler,Cooling
+856,4697,The product keeps switching off.,Product Defect,Webcam,Office
+857,279,My discount was not applied.,Billing,Mouse,Office
+858,3723,The product keeps switching off.,Product Defect,Mouse,Office
+859,1977,I would definitely purchase again.,Positive Feedback,Webcam,Office
+860,4911,Everything works perfectly.,Positive Feedback,Mouse,Office
+861,2703,My refund is still pending.,Billing,Kettle,Kitchen
+862,967,I was charged an additional fee.,Billing,Mouse,Office
+863,3921,An accessory was missing.,Order Fulfillment,Fan,Cooling
+864,4533,Great value for money.,Positive Feedback,Fan,Cooling
+865,2241,Tracking stopped updating.,Delivery,Headphones,Audio
+866,363,Excellent product quality.,Positive Feedback,Webcam,Office
+867,2724,I am very satisfied with my purchase.,Positive Feedback,Headphones,Audio
+868,3872,I would definitely purchase again.,Positive Feedback,Blender,Kitchen
+869,3006,The parcel arrived at the wrong address.,Delivery,Speaker,Audio
+870,883,Great value for money.,Positive Feedback,Lamp,Office
+871,2568,The product keeps switching off.,Product Defect,Speaker,Audio
+872,1066,I am very satisfied with my purchase.,Positive Feedback,Lamp,Office
+873,1516,The casing cracked during normal use.,Product Defect,Speaker,Audio
+874,3351,Delivery was postponed twice.,Delivery,Kettle,Kitchen
+875,2952,Excellent product quality.,Positive Feedback,Fan,Cooling
+876,3717,I was charged twice.,Billing,Air Fryer,Kitchen
+877,2624,My order arrived three days late.,Delivery,Kettle,Kitchen
+878,688,The parcel arrived at the wrong address.,Delivery,Earbuds,Audio
+879,4014,Tracking stopped updating.,Delivery,Webcam,Office
+880,3114,Excellent product quality.,Positive Feedback,Blender,Kitchen
+881,2925,My refund is still pending.,Billing,Mouse,Office
+882,3532,Everything works perfectly.,Positive Feedback,Air Fryer,Kitchen
+883,366,Everything works perfectly.,Positive Feedback,Blender,Kitchen
+884,1726,Excellent product quality.,Positive Feedback,Kettle,Kitchen
+885,584,The casing cracked during normal use.,Product Defect,Headphones,Audio
+886,4106,Excellent product quality.,Positive Feedback,Fan,Cooling
+887,112,The parcel arrived at the wrong address.,Delivery,Cooler,Cooling
+888,3535,Excellent product quality.,Positive Feedback,Fan,Cooling
+889,4645,Everything works perfectly.,Positive Feedback,Lamp,Office
+890,1389,Great value for money.,Positive Feedback,Cooler,Cooling
+891,2578,I would definitely purchase again.,Positive Feedback,Webcam,Office
+892,2701,The parcel arrived at the wrong address.,Delivery,Webcam,Office
+893,3309,Excellent product quality.,Positive Feedback,Headphones,Audio
+894,2083,My discount was not applied.,Billing,Cooler,Cooling
+895,3077,The product stopped working after two days.,Product Defect,Headphones,Audio
+896,1619,Part of my order was missing.,Order Fulfillment,Fan,Cooling
+897,2387,Everything works perfectly.,Positive Feedback,Fan,Cooling
+898,728,I am very satisfied with my purchase.,Positive Feedback,Cooler,Cooling
+899,550,The power button is broken.,Product Defect,Earbuds,Audio
+900,4485,I would definitely purchase again.,Positive Feedback,Speaker,Audio
+901,393,Excellent product quality.,Positive Feedback,Air Fryer,Kitchen
+902,4811,The courier never contacted me.,Delivery,Earbuds,Audio
+903,2965,Everything works perfectly.,Positive Feedback,Keyboard,Office
+904,2099,It overheats within minutes.,Product Defect,Kettle,Kitchen
+905,4989,The power button is broken.,Product Defect,Air Fryer,Kitchen
+906,556,The parcel arrived at the wrong address.,Delivery,Earbuds,Audio
+907,4275,I would definitely purchase again.,Positive Feedback,Headphones,Audio
+908,889,I am very satisfied with my purchase.,Positive Feedback,Kettle,Kitchen
+909,3291,Great value for money.,Positive Feedback,Cooler,Cooling
+910,2941,Everything works perfectly.,Positive Feedback,Blender,Kitchen
+911,4683,Tracking stopped updating.,Delivery,Lamp,Office
+912,4656,My discount was not applied.,Billing,Mouse,Office
+913,2648,I am very satisfied with my purchase.,Positive Feedback,Kettle,Kitchen
+914,1386,Everything works perfectly.,Positive Feedback,Air Fryer,Kitchen
+915,673,Excellent product quality.,Positive Feedback,Lamp,Office
+916,2456,Tracking stopped updating.,Delivery,Speaker,Audio
+917,1333,I was charged an additional fee.,Billing,Air Fryer,Kitchen
+918,4587,Delivery was postponed twice.,Delivery,Mouse,Office
+919,4692,I am very satisfied with my purchase.,Positive Feedback,Headphones,Audio
+920,4250,I am very satisfied with my purchase.,Positive Feedback,Fan,Cooling
+921,3753,Everything works perfectly.,Positive Feedback,Lamp,Office
+922,2072,The parcel arrived at the wrong address.,Delivery,Cooler,Cooling
+923,113,The box was empty.,Order Fulfillment,Blender,Kitchen
+924,14,Part of my order was missing.,Order Fulfillment,Kettle,Kitchen
+925,2249,I would definitely purchase again.,Positive Feedback,Speaker,Audio
+926,3521,I received the wrong product.,Order Fulfillment,Lamp,Office
+927,4447,The parcel arrived at the wrong address.,Delivery,Lamp,Office
+928,1740,I was charged an additional fee.,Billing,Fan,Cooling
+929,192,Great value for money.,Positive Feedback,Keyboard,Office
+930,3771,Everything works perfectly.,Positive Feedback,Lamp,Office
+931,4145,I would definitely purchase again.,Positive Feedback,Speaker,Audio
+932,4853,My refund is still pending.,Billing,Kettle,Kitchen
+933,1758,I am very satisfied with my purchase.,Positive Feedback,Lamp,Office
+934,2876,Everything works perfectly.,Positive Feedback,Kettle,Kitchen
+935,4312,The product keeps switching off.,Product Defect,Webcam,Office
+936,238,Delivery was postponed twice.,Delivery,Earbuds,Audio
+937,1265,The product keeps switching off.,Product Defect,Mouse,Office
+938,3331,I received a different colour.,Order Fulfillment,Cooler,Cooling
+939,2023,Great value for money.,Positive Feedback,Cooler,Cooling
+940,1459,Great value for money.,Positive Feedback,Fan,Cooling
+941,764,I would definitely purchase again.,Positive Feedback,Headphones,Audio
+942,628,Everything works perfectly.,Positive Feedback,Lamp,Office
+943,2778,The box was empty.,Order Fulfillment,Fan,Cooling
+944,2710,Great value for money.,Positive Feedback,Blender,Kitchen
+945,1855,Excellent product quality.,Positive Feedback,Blender,Kitchen
+946,1155,My refund is still pending.,Billing,Webcam,Office
+947,1170,The product keeps switching off.,Product Defect,Air Fryer,Kitchen
+948,4855,Great value for money.,Positive Feedback,Fan,Cooling
+949,2632,I am very satisfied with my purchase.,Positive Feedback,Cooler,Cooling
+950,1090,It overheats within minutes.,Product Defect,Speaker,Audio
+951,2683,The product keeps switching off.,Product Defect,Kettle,Kitchen
+952,3581,The product stopped working after two days.,Product Defect,Keyboard,Office
+953,3364,Great value for money.,Positive Feedback,Air Fryer,Kitchen
+954,1284,I would definitely purchase again.,Positive Feedback,Headphones,Audio
+955,2152,Great value for money.,Positive Feedback,Keyboard,Office
+956,4362,I would definitely purchase again.,Positive Feedback,Webcam,Office
+957,4864,The product stopped working after two days.,Product Defect,Mouse,Office
+958,686,It overheats within minutes.,Product Defect,Lamp,Office
+959,638,I was charged twice.,Billing,Kettle,Kitchen
+960,2356,Everything works perfectly.,Positive Feedback,Webcam,Office
+961,719,Great value for money.,Positive Feedback,Speaker,Audio
+962,4341,The power button is broken.,Product Defect,Mouse,Office
+963,174,The casing cracked during normal use.,Product Defect,Cooler,Cooling
+964,913,I received a different colour.,Order Fulfillment,Lamp,Office
+965,977,I am very satisfied with my purchase.,Positive Feedback,Keyboard,Office
+966,4607,Excellent product quality.,Positive Feedback,Cooler,Cooling
+967,4521,The casing cracked during normal use.,Product Defect,Kettle,Kitchen
+968,2432,Part of my order was missing.,Order Fulfillment,Webcam,Office
+969,3081,Tracking stopped updating.,Delivery,Cooler,Cooling
+970,1918,Excellent product quality.,Positive Feedback,Blender,Kitchen
+971,897,Everything works perfectly.,Positive Feedback,Cooler,Cooling
+972,2879,It overheats within minutes.,Product Defect,Blender,Kitchen
+973,1281,My order arrived three days late.,Delivery,Mouse,Office
+974,2136,Everything works perfectly.,Positive Feedback,Webcam,Office
+975,328,It overheats within minutes.,Product Defect,Fan,Cooling
+976,1135,Great value for money.,Positive Feedback,Mouse,Office
+977,107,The courier never contacted me.,Delivery,Speaker,Audio
+978,4024,Part of my order was missing.,Order Fulfillment,Webcam,Office
+979,1586,The casing cracked during normal use.,Product Defect,Mouse,Office
+980,5000,I would definitely purchase again.,Positive Feedback,Air Fryer,Kitchen
+981,266,An accessory was missing.,Order Fulfillment,Headphones,Audio
+982,1475,Everything works perfectly.,Positive Feedback,Lamp,Office
+983,3041,Everything works perfectly.,Positive Feedback,Keyboard,Office
+984,1825,The product keeps switching off.,Product Defect,Mouse,Office
+985,2937,Excellent product quality.,Positive Feedback,Blender,Kitchen
+986,3881,The power button is broken.,Product Defect,Webcam,Office
+987,1352,I am very satisfied with my purchase.,Positive Feedback,Webcam,Office
+988,2423,I would definitely purchase again.,Positive Feedback,Kettle,Kitchen
+989,392,Great value for money.,Positive Feedback,Blender,Kitchen
+990,837,The parcel arrived at the wrong address.,Delivery,Blender,Kitchen
+991,3059,My order arrived three days late.,Delivery,Blender,Kitchen
+992,323,I would definitely purchase again.,Positive Feedback,Blender,Kitchen
+993,1142,I was charged twice.,Billing,Blender,Kitchen
+994,2052,My order arrived three days late.,Delivery,Blender,Kitchen
+995,2581,Delivery was postponed twice.,Delivery,Earbuds,Audio
+996,3951,The product keeps switching off.,Product Defect,Earbuds,Audio
+997,517,Excellent product quality.,Positive Feedback,Webcam,Office
+998,4708,I would definitely purchase again.,Positive Feedback,Headphones,Audio
+999,3550,My discount was not applied.,Billing,Lamp,Office
+1000,4381,I was charged an additional fee.,Billing,Speaker,Audio
+1001,1928,The product keeps switching off.,Product Defect,Headphones,Audio
+1002,1731,Everything works perfectly.,Positive Feedback,Mouse,Office
+1003,1652,The power button is broken.,Product Defect,Speaker,Audio
+1004,33,Excellent product quality.,Positive Feedback,Fan,Cooling
+1005,3808,The box was empty.,Order Fulfillment,Blender,Kitchen
+1006,3967,It overheats within minutes.,Product Defect,Air Fryer,Kitchen
+1007,4608,Great value for money.,Positive Feedback,Keyboard,Office
+1008,59,The product keeps switching off.,Product Defect,Headphones,Audio
+1009,965,I am very satisfied with my purchase.,Positive Feedback,Keyboard,Office
+1010,1402,Excellent product quality.,Positive Feedback,Fan,Cooling
+1011,195,Great value for money.,Positive Feedback,Earbuds,Audio
+1012,4695,I am very satisfied with my purchase.,Positive Feedback,Air Fryer,Kitchen
+1013,970,An accessory was missing.,Order Fulfillment,Blender,Kitchen
+1014,2547,Excellent product quality.,Positive Feedback,Keyboard,Office
+1015,2019,I would definitely purchase again.,Positive Feedback,Speaker,Audio
+1016,4882,Everything works perfectly.,Positive Feedback,Blender,Kitchen
+1017,3930,Excellent product quality.,Positive Feedback,Fan,Cooling
+1018,1429,I would definitely purchase again.,Positive Feedback,Fan,Cooling
+1019,4348,Excellent product quality.,Positive Feedback,Lamp,Office
+1020,2817,I would definitely purchase again.,Positive Feedback,Blender,Kitchen
+1021,84,The product keeps switching off.,Product Defect,Webcam,Office
+1022,495,I am very satisfied with my purchase.,Positive Feedback,Headphones,Audio
+1023,4474,An accessory was missing.,Order Fulfillment,Earbuds,Audio
+1024,3389,The product keeps switching off.,Product Defect,Speaker,Audio
+1025,4009,The casing cracked during normal use.,Product Defect,Kettle,Kitchen
+1026,4360,I would definitely purchase again.,Positive Feedback,Blender,Kitchen
+1027,34,Excellent product quality.,Positive Feedback,Headphones,Audio
+1028,4079,I am very satisfied with my purchase.,Positive Feedback,Air Fryer,Kitchen
+1029,3873,I am very satisfied with my purchase.,Positive Feedback,Headphones,Audio
+1030,483,I would definitely purchase again.,Positive Feedback,Air Fryer,Kitchen
+1031,1002,Great value for money.,Positive Feedback,Mouse,Office
+1032,4622,I would definitely purchase again.,Positive Feedback,Headphones,Audio
+1033,4477,Excellent product quality.,Positive Feedback,Blender,Kitchen
+1034,1933,Excellent product quality.,Positive Feedback,Keyboard,Office
+1035,1216,Everything works perfectly.,Positive Feedback,Cooler,Cooling
+1036,993,Great value for money.,Positive Feedback,Kettle,Kitchen
+1037,2862,My order arrived three days late.,Delivery,Speaker,Audio
+1038,3473,Great value for money.,Positive Feedback,Earbuds,Audio
+1039,2930,My order arrived three days late.,Delivery,Headphones,Audio
+1040,202,I would definitely purchase again.,Positive Feedback,Speaker,Audio
+1041,1535,The casing cracked during normal use.,Product Defect,Earbuds,Audio
+1042,3308,Great value for money.,Positive Feedback,Kettle,Kitchen
+1043,359,It overheats within minutes.,Product Defect,Earbuds,Audio
+1044,2071,I am very satisfied with my purchase.,Positive Feedback,Cooler,Cooling
+1045,1760,I am very satisfied with my purchase.,Positive Feedback,Earbuds,Audio
+1046,2513,It overheats within minutes.,Product Defect,Webcam,Office
+1047,4585,Everything works perfectly.,Positive Feedback,Fan,Cooling
+1048,1583,Great value for money.,Positive Feedback,Speaker,Audio
+1049,50,Excellent product quality.,Positive Feedback,Webcam,Office
+1050,4875,Great value for money.,Positive Feedback,Earbuds,Audio
+1051,1390,Everything works perfectly.,Positive Feedback,Blender,Kitchen
+1052,3232,The product stopped working after two days.,Product Defect,Blender,Kitchen
+1053,2112,I am very satisfied with my purchase.,Positive Feedback,Keyboard,Office
+1054,881,Delivery was postponed twice.,Delivery,Mouse,Office
+1055,2194,I would definitely purchase again.,Positive Feedback,Keyboard,Office
+1056,1183,The product keeps switching off.,Product Defect,Headphones,Audio
+1057,1989,Great value for money.,Positive Feedback,Kettle,Kitchen
+1058,284,The product stopped working after two days.,Product Defect,Speaker,Audio
+1059,3189,Part of my order was missing.,Order Fulfillment,Headphones,Audio
+1060,1958,I was charged an additional fee.,Billing,Webcam,Office
+1061,716,Great value for money.,Positive Feedback,Headphones,Audio
+1062,3948,Great value for money.,Positive Feedback,Cooler,Cooling
+1063,1309,I would definitely purchase again.,Positive Feedback,Headphones,Audio
+1064,4899,I would definitely purchase again.,Positive Feedback,Mouse,Office
+1065,3421,I would definitely purchase again.,Positive Feedback,Mouse,Office
+1066,2670,The power button is broken.,Product Defect,Keyboard,Office
+1067,2232,Excellent product quality.,Positive Feedback,Mouse,Office
+1068,1307,Great value for money.,Positive Feedback,Kettle,Kitchen
+1069,2041,The box was empty.,Order Fulfillment,Blender,Kitchen
+1070,3255,The casing cracked during normal use.,Product Defect,Earbuds,Audio
+1071,293,Excellent product quality.,Positive Feedback,Speaker,Audio
+1072,3323,Tracking stopped updating.,Delivery,Fan,Cooling
+1073,65,My order arrived three days late.,Delivery,Speaker,Audio
+1074,2751,I would definitely purchase again.,Positive Feedback,Earbuds,Audio
+1075,1521,I would definitely purchase again.,Positive Feedback,Fan,Cooling
+1076,1364,An accessory was missing.,Order Fulfillment,Kettle,Kitchen
+1077,1330,The casing cracked during normal use.,Product Defect,Blender,Kitchen
+1078,4702,I am very satisfied with my purchase.,Positive Feedback,Speaker,Audio
+1079,1932,Great value for money.,Positive Feedback,Fan,Cooling
+1080,755,Everything works perfectly.,Positive Feedback,Fan,Cooling
+1081,2605,I was charged twice.,Billing,Kettle,Kitchen
+1082,2043,Excellent product quality.,Positive Feedback,Blender,Kitchen
+1083,2603,Part of my order was missing.,Order Fulfillment,Blender,Kitchen
+1084,320,Tracking stopped updating.,Delivery,Earbuds,Audio
+1085,3352,The product stopped working after two days.,Product Defect,Air Fryer,Kitchen
+1086,2789,Everything works perfectly.,Positive Feedback,Cooler,Cooling
+1087,2738,The power button is broken.,Product Defect,Earbuds,Audio
+1088,1318,The courier never contacted me.,Delivery,Webcam,Office
+1089,1234,I would definitely purchase again.,Positive Feedback,Cooler,Cooling
+1090,1593,I was charged twice.,Billing,Blender,Kitchen
+1091,812,Great value for money.,Positive Feedback,Kettle,Kitchen
+1092,1327,Tracking stopped updating.,Delivery,Fan,Cooling
+1093,4092,My order arrived three days late.,Delivery,Headphones,Audio
+1094,2091,I would definitely purchase again.,Positive Feedback,Keyboard,Office
+1095,2535,My order arrived three days late.,Delivery,Air Fryer,Kitchen
+1096,4267,Everything works perfectly.,Positive Feedback,Speaker,Audio
+1097,1180,I am very satisfied with my purchase.,Positive Feedback,Earbuds,Audio
+1098,1937,Excellent product quality.,Positive Feedback,Air Fryer,Kitchen
+1099,1283,I was charged twice.,Billing,Kettle,Kitchen
+1100,1938,Excellent product quality.,Positive Feedback,Air Fryer,Kitchen
+1101,1492,Excellent product quality.,Positive Feedback,Kettle,Kitchen
+1102,2813,Great value for money.,Positive Feedback,Air Fryer,Kitchen
+1103,3560,The invoice amount is incorrect.,Billing,Kettle,Kitchen
+1104,3069,I am very satisfied with my purchase.,Positive Feedback,Keyboard,Office
+1105,553,Great value for money.,Positive Feedback,Kettle,Kitchen
+1106,4152,I received a different colour.,Order Fulfillment,Headphones,Audio
+1107,4196,I am very satisfied with my purchase.,Positive Feedback,Keyboard,Office
+1108,2334,I would definitely purchase again.,Positive Feedback,Keyboard,Office
+1109,2016,I am very satisfied with my purchase.,Positive Feedback,Speaker,Audio
+1110,2472,It overheats within minutes.,Product Defect,Lamp,Office
+1111,3887,Great value for money.,Positive Feedback,Keyboard,Office
+1112,1127,The product stopped working after two days.,Product Defect,Blender,Kitchen
+1113,2545,I received the wrong product.,Order Fulfillment,Blender,Kitchen
+1114,4884,Everything works perfectly.,Positive Feedback,Fan,Cooling
+1115,1503,The courier never contacted me.,Delivery,Air Fryer,Kitchen
+1116,4019,I am very satisfied with my purchase.,Positive Feedback,Cooler,Cooling
+1117,736,The box was empty.,Order Fulfillment,Keyboard,Office
+1118,3565,I would definitely purchase again.,Positive Feedback,Air Fryer,Kitchen
+1119,4830,I was charged twice.,Billing,Webcam,Office
+1120,1122,I am very satisfied with my purchase.,Positive Feedback,Speaker,Audio
+1121,3197,Great value for money.,Positive Feedback,Cooler,Cooling
+1122,2090,Everything works perfectly.,Positive Feedback,Air Fryer,Kitchen
+1123,3840,I would definitely purchase again.,Positive Feedback,Earbuds,Audio
+1124,2162,Excellent product quality.,Positive Feedback,Cooler,Cooling
+1125,2040,The invoice amount is incorrect.,Billing,Fan,Cooling
+1126,272,I am very satisfied with my purchase.,Positive Feedback,Mouse,Office
+1127,296,The parcel arrived at the wrong address.,Delivery,Lamp,Office
+1128,1231,Delivery was postponed twice.,Delivery,Webcam,Office
+1129,72,I would definitely purchase again.,Positive Feedback,Fan,Cooling
+1130,3646,The invoice amount is incorrect.,Billing,Fan,Cooling
+1131,1732,The casing cracked during normal use.,Product Defect,Fan,Cooling
+1132,2524,Excellent product quality.,Positive Feedback,Blender,Kitchen
+1133,2741,Great value for money.,Positive Feedback,Headphones,Audio
+1134,4383,Tracking stopped updating.,Delivery,Earbuds,Audio
+1135,4713,Great value for money.,Positive Feedback,Headphones,Audio
+1136,1895,Excellent product quality.,Positive Feedback,Lamp,Office
+1137,1569,Great value for money.,Positive Feedback,Mouse,Office
+1138,1277,I would definitely purchase again.,Positive Feedback,Earbuds,Audio
+1139,116,Great value for money.,Positive Feedback,Lamp,Office
+1140,4224,The invoice amount is incorrect.,Billing,Mouse,Office
+1141,4084,Tracking stopped updating.,Delivery,Fan,Cooling
+1142,564,Delivery was postponed twice.,Delivery,Lamp,Office
+1143,3658,Great value for money.,Positive Feedback,Lamp,Office
+1144,4927,The invoice amount is incorrect.,Billing,Headphones,Audio
+1145,2183,I am very satisfied with my purchase.,Positive Feedback,Webcam,Office
+1146,949,The box was empty.,Order Fulfillment,Speaker,Audio
+1147,4332,Excellent product quality.,Positive Feedback,Keyboard,Office
+1148,998,I would definitely purchase again.,Positive Feedback,Headphones,Audio
+1149,1640,I am very satisfied with my purchase.,Positive Feedback,Cooler,Cooling
+1150,917,Everything works perfectly.,Positive Feedback,Keyboard,Office
+1151,398,The box was empty.,Order Fulfillment,Cooler,Cooling
+1152,4417,My discount was not applied.,Billing,Speaker,Audio
+1153,334,Everything works perfectly.,Positive Feedback,Speaker,Audio
+1154,1106,The casing cracked during normal use.,Product Defect,Earbuds,Audio
+1155,2709,Great value for money.,Positive Feedback,Headphones,Audio
+1156,4631,I was charged twice.,Billing,Cooler,Cooling
+1157,1452,The parcel arrived at the wrong address.,Delivery,Keyboard,Office
+1158,839,Great value for money.,Positive Feedback,Speaker,Audio
+1159,1427,I am very satisfied with my purchase.,Positive Feedback,Blender,Kitchen
+1160,1581,Everything works perfectly.,Positive Feedback,Cooler,Cooling
+1161,3946,Excellent product quality.,Positive Feedback,Mouse,Office
+1162,4647,Great value for money.,Positive Feedback,Cooler,Cooling
+1163,1804,Great value for money.,Positive Feedback,Kettle,Kitchen
+1164,3608,The box was empty.,Order Fulfillment,Earbuds,Audio
+1165,4226,Great value for money.,Positive Feedback,Mouse,Office
+1166,1887,Everything works perfectly.,Positive Feedback,Blender,Kitchen
+1167,3036,Great value for money.,Positive Feedback,Headphones,Audio
+1168,2621,Excellent product quality.,Positive Feedback,Fan,Cooling
+1169,3256,An accessory was missing.,Order Fulfillment,Fan,Cooling
+1170,121,The casing cracked during normal use.,Product Defect,Cooler,Cooling
+1171,1973,My discount was not applied.,Billing,Webcam,Office
+1172,3128,Everything works perfectly.,Positive Feedback,Mouse,Office
+1173,67,Tracking stopped updating.,Delivery,Webcam,Office
+1174,88,My refund is still pending.,Billing,Fan,Cooling
+1175,4172,I was charged twice.,Billing,Fan,Cooling
+1176,410,Everything works perfectly.,Positive Feedback,Cooler,Cooling
+1177,1634,The box was empty.,Order Fulfillment,Keyboard,Office
+1178,864,Excellent product quality.,Positive Feedback,Cooler,Cooling
+1179,1606,I received the wrong product.,Order Fulfillment,Cooler,Cooling
+1180,4030,I am very satisfied with my purchase.,Positive Feedback,Speaker,Audio
+1181,1601,Everything works perfectly.,Positive Feedback,Fan,Cooling
+1182,4946,An accessory was missing.,Order Fulfillment,Mouse,Office
+1183,3215,Great value for money.,Positive Feedback,Earbuds,Audio
+1184,1310,Excellent product quality.,Positive Feedback,Mouse,Office
+1185,3961,I am very satisfied with my purchase.,Positive Feedback,Fan,Cooling
+1186,2633,The product keeps switching off.,Product Defect,Kettle,Kitchen
+1187,2056,Excellent product quality.,Positive Feedback,Kettle,Kitchen
+1188,3314,Tracking stopped updating.,Delivery,Keyboard,Office
+1189,1000,Great value for money.,Positive Feedback,Webcam,Office
+1190,138,Great value for money.,Positive Feedback,Webcam,Office
+1191,1479,I was charged an additional fee.,Billing,Kettle,Kitchen
+1192,3133,Great value for money.,Positive Feedback,Keyboard,Office
+1193,3170,I am very satisfied with my purchase.,Positive Feedback,Cooler,Cooling
+1194,1299,Everything works perfectly.,Positive Feedback,Lamp,Office
+1195,3159,I am very satisfied with my purchase.,Positive Feedback,Cooler,Cooling
+1196,2011,The product keeps switching off.,Product Defect,Speaker,Audio
+1197,490,Everything works perfectly.,Positive Feedback,Earbuds,Audio
+1198,1945,I received the wrong product.,Order Fulfillment,Keyboard,Office
+1199,3191,I would definitely purchase again.,Positive Feedback,Air Fryer,Kitchen
+1200,3906,I was charged twice.,Billing,Keyboard,Office

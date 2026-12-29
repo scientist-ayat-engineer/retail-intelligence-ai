@@ -1,0 +1,26 @@
+review_text,label
+My package arrived much later than promised.,Delivery
+The courier failed to deliver my order on time.,Delivery
+I cannot track my shipment anymore.,Delivery
+My parcel was sent to the wrong location.,Delivery
+I have been waiting for my delivery for over a week.,Delivery
+The device stopped functioning after a few hours.,Product Defect
+The charging port does not work properly.,Product Defect
+The product makes unusual noises during operation.,Product Defect
+The screen started flickering after one day.,Product Defect
+The appliance becomes extremely hot during normal use.,Product Defect
+Money was deducted from my account twice.,Billing
+I have not received my approved refund.,Billing
+The amount on my receipt is incorrect.,Billing
+My promotional discount was not applied.,Billing
+I was charged more than the displayed price.,Billing
+I ordered a black product but received a white one.,Order Fulfillment
+The charging cable was missing from the package.,Order Fulfillment
+I received a completely different product.,Order Fulfillment
+Only two of the three ordered items were included.,Order Fulfillment
+The package contained the incorrect model.,Order Fulfillment
+I am extremely happy with my purchase.,Positive Feedback
+The product exceeded my expectations.,Positive Feedback
+The quality is excellent for this price.,Positive Feedback
+I would recommend this product to everyone.,Positive Feedback
+The product performs exactly as advertised.,Positive Feedback
